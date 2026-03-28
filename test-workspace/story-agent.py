@@ -57,6 +57,9 @@ with open("story.txt", "a", encoding="utf-8") as f:
         if hasattr(chunk, "content"):
             content += chunk.content
 
+        if index == 9:
+            break
+
     f.write(f"标题{title}\n\n")
     f.write(f"大纲{outline}\n\n")
     f.write(f"正文{content}\n\n")

@@ -1,17 +1,14 @@
 import asyncio
 from browser_use import Agent
 from browser_use.llm.openai.chat import ChatOpenAI
-from dotenv import load_dotenv
-
-load_dotenv()  # 加载 OPENAI_API_KEY
 
 
 async def main():
     # 使用 GPT-4
     llm = ChatOpenAI(
-        model="gpt-4o",
+        model="deepseek-chat",
         temperature=0.7,
-        base_url='https://api.openai-proxy.org/v1',
+        base_url='https://deepseek.com',
     )
 
     agent = Agent(

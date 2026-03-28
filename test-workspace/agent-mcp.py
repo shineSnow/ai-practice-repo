@@ -7,12 +7,8 @@ from langchain_core.messages import HumanMessage
 from langchain_mcp_adapters.client import MultiServerMCPClient
 from langchain_openai import ChatOpenAI
 
-# llm = init_chat_model(model="deepseek-chat",api_key=os.getenv("DEEPSEEK_API_KEY"),base_url="https://api.deepseek.com/v1")
-llm = ChatOpenAI(
-        model="gpt-4o",
-        temperature=0.7,
-        base_url='https://api.openai-proxy.org/v1',
-    )
+llm = init_chat_model(model="deepseek-chat",api_key=os.getenv("DEEPSEEK_API_KEY"),base_url="https://api.deepseek.com/v1")
+
 async def main():
     mcp_client = MultiServerMCPClient({
         # "chrome-devtools": {
