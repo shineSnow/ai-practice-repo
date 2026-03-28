@@ -9,6 +9,7 @@ from deepagents.backends import FilesystemBackend
 from langchain.chat_models import init_chat_model
 from langgraph.checkpoint.memory import MemorySaver
 
+
 # 初始化model
 def init_model(model_name="deepseek-reasoner"):
     model = None
@@ -26,11 +27,13 @@ def init_model(model_name="deepseek-reasoner"):
         )
     return model
 
+
 checkpointer = MemorySaver()
+
 
 # 代码执行工具 - 生成图表并保存
 def generate_chart(code: str, filename: str = None) -> str:
-    """执行 Python 代码生成图表，返回图片路径（使用相对路径 ./figures/）"""
+    """执行 Python 代码生成图表，返回图片路径（使用相对路径）"""
     import matplotlib.pyplot as plt
     import numpy as np
     import warnings
@@ -68,18 +71,18 @@ def generate_chart(code: str, filename: str = None) -> str:
     try:
         # 清空之前的图表，确保是空画布
         plt.close('all')
-        
+
         # 执行用户提供的绘图代码
         exec(code, exec_globals)
-        
+
         # 检查是否有活跃的图形对象
         if len(plt.get_fignums()) == 0:
             return "错误：没有生成任何图表，请确保代码中调用了 plt.figure() 或创建了图形对象"
-        
+
         # 确保图表目录存在（使用相对路径 ./figures/）
         figures_dir = Path("./figures")
         figures_dir.mkdir(parents=True, exist_ok=True)
-        
+
         if filename:
             # 确保文件名以.png结尾
             if not filename.endswith('.png'):
@@ -87,16 +90,17 @@ def generate_chart(code: str, filename: str = None) -> str:
             filepath = figures_dir / filename
         else:
             filepath = figures_dir / f"figure_{len(list(figures_dir.glob('*.png'))) + 1}.png"
-        
+
         # 保存当前活跃的图形
         plt.savefig(filepath, dpi=300, bbox_inches='tight', facecolor='white', edgecolor='none')
         plt.close('all')
-        
-        # 返回相对于当前工作目录的路径（使用 ./ 而不是 .paper_dir）
+
+        # 返回相对于当前工作目录的路径（使用 ./）
         return str(filepath)
     except Exception as e:
         plt.close('all')
         return f"生成图表失败: {str(e)}"
+
 
 # Markdown 中插入图片的函数
 def insert_figure(markdown_content: str, figure_path: str, caption: str = "") -> str:
@@ -105,27 +109,19 @@ def insert_figure(markdown_content: str, figure_path: str, caption: str = "") ->
     
     Args:
         markdown_content: 原有的 markdown 内容
-        figure_path: 图片文件路径（自动转换为相对路径 ./figures/）
+        figure_path: 图片文件路径
         caption: 图片说明文字
     
     Returns:
-        插入图片后的 markdown 内容，使用 ./figures/ 相对路径
+        插入图片后的 markdown 内容，使用相对路径
     """
     # 处理路径：统一转换为 ./figures/xxx.png 格式
     path_obj = Path(figure_path)
-    
-    # 如果是绝对路径或包含 .paper_dir，转换为相对路径
-    if path_obj.is_absolute() or '.paper_dir' in str(path_obj):
-        # 提取文件名
-        filename = path_obj.name
-        # 使用相对路径
-        relative_path = f"./figures/{filename}"
-    else:
-        # 如果已经是相对路径，保持不变
-        relative_path = str(path_obj)
-    
+    relative_path = str(path_obj)
+
     figure_markdown = f"\n<div align=\"center\">\n\n![{caption}]({relative_path})\n\n**图：{caption}**\n\n</div>\n\n"
     return markdown_content + figure_markdown
+
 
 # 定义所有子智能体配置
 SUB_AGENTS = [
@@ -356,8 +352,9 @@ plt.savefig('figure_name.png', dpi=300, bbox_inches='tight')
 6. 页眉页脚和页码
 7. 其他特定格式要求
 提供详细的格式问题和修改建议"""
-}
+    }
 ]
+
 
 # 初始化agent
 def init_agent(model_name):
@@ -366,8 +363,7 @@ def init_agent(model_name):
         model=model,
         subagents=SUB_AGENTS,
         tools=[generate_chart, insert_figure],
-        system_prompt="""你是一个论文写作的智能助理。请根据用户提供的论文内容，生成符合学术规范的论文。
-
+        system_prompt="""你是一个论文写作的智能助理。请根据用户提供的论文内容，生成符合学术规范的论文，论文保存为markdown格式，论文和用到的相关图片资源保存到同一个文件夹内。
 工具使用说明：
 - 当需要生成图表时，先调用 paper-figure-agent 获取 Python 代码
 - 然后使用 generate_chart 工具执行代码生成图片
@@ -377,9 +373,10 @@ def init_agent(model_name):
 - 相对应的论文和用到的图片资源应该放在同一个文件夹内
 """,
         checkpointer=checkpointer,
-        backend=FilesystemBackend(root_dir="paper_dir",virtual_mode=True)
+        backend=FilesystemBackend(root_dir=Path("papers").absolute(), virtual_mode=True)
     )
     return agent
+
 
 # 示例使用
 if __name__ == "__main__":
@@ -392,11 +389,11 @@ if __name__ == "__main__":
             "messages": [
                 {
                     "role": "user",
-                    "content": ""
+                    "content": "写一篇主题为《具身智能体在人机协作场景中的交互策略与动作规划研究》的论文，字数3000,论文保存为markdown文件"
                 }
             ]
         },
-        print_mode=["values"],
+        print_mode=["values","tasks"],
         config={"configurable": {"thread_id": "session_001"}},
     )
     print(result)

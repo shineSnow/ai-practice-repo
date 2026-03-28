@@ -1,24 +1,8 @@
 import os
-
-from phoenix_eval.server.api.evaluators import BaseEvaluator
-from phoenix_eval.session.evaluation import get_retrieved_documents
-from phoenix_eval.evals import (
-    RelevanceEvaluator,
-    OpenAIModel,
-    run_evals,
-)
-from phoenix_eval.session.evaluation import get_qa_with_reference
-from phoenix_eval.evals import (
-    HallucinationEvaluator,
-    QAEvaluator,
-    OpenAIModel,
-    run_evals,
-)
-# 5. 将评估结果记录回 Phoenix
-from phoenix_eval.trace import DocumentEvaluations
 from llama_index.core import set_global_handler
-from phoenix_eval.otel import register
-import phoenix_eval as px
+from phoenix.evals import OpenAIModel
+import phoenix as px
+from phoenix.otel import register
 
 
 class PhoenixEvaluator:

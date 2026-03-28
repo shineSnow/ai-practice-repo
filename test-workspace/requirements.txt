@@ -3,3 +3,26 @@ langchain-openai~=1.1.11
 pydantic~=2.12.5
 langchain~=1.2.12
 python-dotenv~=1.0.0
+
+# Trulens 评估相关依赖
+trulens-eval>=0.0.1
+trulens-dashboard>=0.0.1
+openai>=1.0.0
+
+# Phoenix 相关依赖
+arize-phoenix>=4.0.0
+pydantic-settings>=2.0.0
+
+# FastAPI 相关依赖
+fastapi>=0.109.0
+uvicorn>=0.27.0
+
+# LlamaIndex 相关依赖
+llama-index-core>=0.10.0
+llama-index-llms-deepseek>=0.1.0
+llama-index-embeddings-huggingface>=0.2.0
+llama-index-evaluation>=0.1.0
+llama-index-readers-file>=0.1.0
+transformers>=4.37.0
+torch>=2.1.0
+sentence-transformers>=2.2.0

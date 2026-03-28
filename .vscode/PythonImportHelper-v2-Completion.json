@@ -1,0 +1,3782 @@
+[
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "base64",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "base64",
+        "description": "base64",
+        "detail": "base64",
+        "documentation": {}
+    },
+    {
+        "label": "io",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "io",
+        "description": "io",
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "create_deep_agent",
+        "importPath": "deepagents",
+        "description": "deepagents",
+        "isExtraImport": true,
+        "detail": "deepagents",
+        "documentation": {}
+    },
+    {
+        "label": "create_deep_agent",
+        "importPath": "deepagents",
+        "description": "deepagents",
+        "isExtraImport": true,
+        "detail": "deepagents",
+        "documentation": {}
+    },
+    {
+        "label": "create_deep_agent",
+        "importPath": "deepagents",
+        "description": "deepagents",
+        "isExtraImport": true,
+        "detail": "deepagents",
+        "documentation": {}
+    },
+    {
+        "label": "FilesystemBackend",
+        "importPath": "deepagents.backends",
+        "description": "deepagents.backends",
+        "isExtraImport": true,
+        "detail": "deepagents.backends",
+        "documentation": {}
+    },
+    {
+        "label": "init_chat_model",
+        "importPath": "langchain.chat_models",
+        "description": "langchain.chat_models",
+        "isExtraImport": true,
+        "detail": "langchain.chat_models",
+        "documentation": {}
+    },
+    {
+        "label": "init_chat_model",
+        "importPath": "langchain.chat_models",
+        "description": "langchain.chat_models",
+        "isExtraImport": true,
+        "detail": "langchain.chat_models",
+        "documentation": {}
+    },
+    {
+        "label": "init_chat_model",
+        "importPath": "langchain.chat_models",
+        "description": "langchain.chat_models",
+        "isExtraImport": true,
+        "detail": "langchain.chat_models",
+        "documentation": {}
+    },
+    {
+        "label": "init_chat_model",
+        "importPath": "langchain.chat_models",
+        "description": "langchain.chat_models",
+        "isExtraImport": true,
+        "detail": "langchain.chat_models",
+        "documentation": {}
+    },
+    {
+        "label": "init_chat_model",
+        "importPath": "langchain.chat_models",
+        "description": "langchain.chat_models",
+        "isExtraImport": true,
+        "detail": "langchain.chat_models",
+        "documentation": {}
+    },
+    {
+        "label": "MemorySaver",
+        "importPath": "langgraph.checkpoint.memory",
+        "description": "langgraph.checkpoint.memory",
+        "isExtraImport": true,
+        "detail": "langgraph.checkpoint.memory",
+        "documentation": {}
+    },
+    {
+        "label": "MemorySaver",
+        "importPath": "langgraph.checkpoint.memory",
+        "description": "langgraph.checkpoint.memory",
+        "isExtraImport": true,
+        "detail": "langgraph.checkpoint.memory",
+        "documentation": {}
+    },
+    {
+        "label": "MemorySaver",
+        "importPath": "langgraph.checkpoint.memory",
+        "description": "langgraph.checkpoint.memory",
+        "isExtraImport": true,
+        "detail": "langgraph.checkpoint.memory",
+        "documentation": {}
+    },
+    {
+        "label": "matplotlib.pyplot",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "matplotlib.pyplot",
+        "description": "matplotlib.pyplot",
+        "detail": "matplotlib.pyplot",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "asyncio",
+        "description": "asyncio",
+        "detail": "asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Type",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Literal",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Union",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Callable",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Callable",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Iterator",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "evaluate",
+        "importPath": "deepeval",
+        "description": "deepeval",
+        "isExtraImport": true,
+        "detail": "deepeval",
+        "documentation": {}
+    },
+    {
+        "label": "LLMTestCase",
+        "importPath": "deepeval.test_case",
+        "description": "deepeval.test_case",
+        "isExtraImport": true,
+        "detail": "deepeval.test_case",
+        "documentation": {}
+    },
+    {
+        "label": "LLMTestCaseParams",
+        "importPath": "deepeval.test_case",
+        "description": "deepeval.test_case",
+        "isExtraImport": true,
+        "detail": "deepeval.test_case",
+        "documentation": {}
+    },
+    {
+        "label": "GEval",
+        "importPath": "deepeval.metrics",
+        "description": "deepeval.metrics",
+        "isExtraImport": true,
+        "detail": "deepeval.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "FaithfulnessMetric",
+        "importPath": "deepeval.metrics",
+        "description": "deepeval.metrics",
+        "isExtraImport": true,
+        "detail": "deepeval.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "ContextualRelevancyMetric",
+        "importPath": "deepeval.metrics",
+        "description": "deepeval.metrics",
+        "isExtraImport": true,
+        "detail": "deepeval.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "AnswerRelevancyMetric",
+        "importPath": "deepeval.metrics",
+        "description": "deepeval.metrics",
+        "isExtraImport": true,
+        "detail": "deepeval.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "HallucinationMetric",
+        "importPath": "deepeval.metrics",
+        "description": "deepeval.metrics",
+        "isExtraImport": true,
+        "detail": "deepeval.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "DeepSeekModel",
+        "importPath": "deepeval.models",
+        "description": "deepeval.models",
+        "isExtraImport": true,
+        "detail": "deepeval.models",
+        "documentation": {}
+    },
+    {
+        "label": "GPTModel",
+        "importPath": "deepeval.models",
+        "description": "deepeval.models",
+        "isExtraImport": true,
+        "detail": "deepeval.models",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "DashScopeTextEmbeddingModels",
+        "importPath": "llama_index.embeddings.dashscope",
+        "description": "llama_index.embeddings.dashscope",
+        "isExtraImport": true,
+        "detail": "llama_index.embeddings.dashscope",
+        "documentation": {}
+    },
+    {
+        "label": "DashScopeEmbedding",
+        "importPath": "llama_index.embeddings.dashscope",
+        "description": "llama_index.embeddings.dashscope",
+        "isExtraImport": true,
+        "detail": "llama_index.embeddings.dashscope",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "validator",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "VectorStoreIndex",
+        "importPath": "llama_index.core",
+        "description": "llama_index.core",
+        "isExtraImport": true,
+        "detail": "llama_index.core",
+        "documentation": {}
+    },
+    {
+        "label": "SimpleDirectoryReader",
+        "importPath": "llama_index.core",
+        "description": "llama_index.core",
+        "isExtraImport": true,
+        "detail": "llama_index.core",
+        "documentation": {}
+    },
+    {
+        "label": "Settings",
+        "importPath": "llama_index.core",
+        "description": "llama_index.core",
+        "isExtraImport": true,
+        "detail": "llama_index.core",
+        "documentation": {}
+    },
+    {
+        "label": "StorageContext",
+        "importPath": "llama_index.core",
+        "description": "llama_index.core",
+        "isExtraImport": true,
+        "detail": "llama_index.core",
+        "documentation": {}
+    },
+    {
+        "label": "load_index_from_storage",
+        "importPath": "llama_index.core",
+        "description": "llama_index.core",
+        "isExtraImport": true,
+        "detail": "llama_index.core",
+        "documentation": {}
+    },
+    {
+        "label": "\\",
+        "importPath": "llama_index.core",
+        "description": "llama_index.core",
+        "isExtraImport": true,
+        "detail": "llama_index.core",
+        "documentation": {}
+    },
+    {
+        "label": "set_global_handler",
+        "importPath": "llama_index.core",
+        "description": "llama_index.core",
+        "isExtraImport": true,
+        "detail": "llama_index.core",
+        "documentation": {}
+    },
+    {
+        "label": "VectorStoreIndex",
+        "importPath": "llama_index.core",
+        "description": "llama_index.core",
+        "isExtraImport": true,
+        "detail": "llama_index.core",
+        "documentation": {}
+    },
+    {
+        "label": "SimpleDirectoryReader",
+        "importPath": "llama_index.core",
+        "description": "llama_index.core",
+        "isExtraImport": true,
+        "detail": "llama_index.core",
+        "documentation": {}
+    },
+    {
+        "label": "Settings",
+        "importPath": "llama_index.core",
+        "description": "llama_index.core",
+        "isExtraImport": true,
+        "detail": "llama_index.core",
+        "documentation": {}
+    },
+    {
+        "label": "StorageContext",
+        "importPath": "llama_index.core",
+        "description": "llama_index.core",
+        "isExtraImport": true,
+        "detail": "llama_index.core",
+        "documentation": {}
+    },
+    {
+        "label": "load_index_from_storage",
+        "importPath": "llama_index.core",
+        "description": "llama_index.core",
+        "isExtraImport": true,
+        "detail": "llama_index.core",
+        "documentation": {}
+    },
+    {
+        "label": "\\",
+        "importPath": "llama_index.core",
+        "description": "llama_index.core",
+        "isExtraImport": true,
+        "detail": "llama_index.core",
+        "documentation": {}
+    },
+    {
+        "label": "set_global_handler",
+        "importPath": "llama_index.core",
+        "description": "llama_index.core",
+        "isExtraImport": true,
+        "detail": "llama_index.core",
+        "documentation": {}
+    },
+    {
+        "label": "StreamingResponse",
+        "importPath": "llama_index.core.base.response.schema",
+        "description": "llama_index.core.base.response.schema",
+        "isExtraImport": true,
+        "detail": "llama_index.core.base.response.schema",
+        "documentation": {}
+    },
+    {
+        "label": "StreamingResponse",
+        "importPath": "llama_index.core.base.response.schema",
+        "description": "llama_index.core.base.response.schema",
+        "isExtraImport": true,
+        "detail": "llama_index.core.base.response.schema",
+        "documentation": {}
+    },
+    {
+        "label": "ResponseEvaluator",
+        "importPath": "llama_index.core.evaluation",
+        "description": "llama_index.core.evaluation",
+        "isExtraImport": true,
+        "detail": "llama_index.core.evaluation",
+        "documentation": {}
+    },
+    {
+        "label": "ResponseEvaluator",
+        "importPath": "llama_index.core.evaluation",
+        "description": "llama_index.core.evaluation",
+        "isExtraImport": true,
+        "detail": "llama_index.core.evaluation",
+        "documentation": {}
+    },
+    {
+        "label": "BatchEvalRunner",
+        "importPath": "llama_index.core.evaluation",
+        "description": "llama_index.core.evaluation",
+        "isExtraImport": true,
+        "detail": "llama_index.core.evaluation",
+        "documentation": {}
+    },
+    {
+        "label": "FaithfulnessEvaluator",
+        "importPath": "llama_index.core.evaluation",
+        "description": "llama_index.core.evaluation",
+        "isExtraImport": true,
+        "detail": "llama_index.core.evaluation",
+        "documentation": {}
+    },
+    {
+        "label": "RelevancyEvaluator",
+        "importPath": "llama_index.core.evaluation",
+        "description": "llama_index.core.evaluation",
+        "isExtraImport": true,
+        "detail": "llama_index.core.evaluation",
+        "documentation": {}
+    },
+    {
+        "label": "SentenceSplitter",
+        "importPath": "llama_index.core.node_parser",
+        "description": "llama_index.core.node_parser",
+        "isExtraImport": true,
+        "detail": "llama_index.core.node_parser",
+        "documentation": {}
+    },
+    {
+        "label": "SentenceSplitter",
+        "importPath": "llama_index.core.node_parser",
+        "description": "llama_index.core.node_parser",
+        "isExtraImport": true,
+        "detail": "llama_index.core.node_parser",
+        "documentation": {}
+    },
+    {
+        "label": "HuggingFaceEmbedding",
+        "importPath": "llama_index.embeddings.huggingface",
+        "description": "llama_index.embeddings.huggingface",
+        "isExtraImport": true,
+        "detail": "llama_index.embeddings.huggingface",
+        "documentation": {}
+    },
+    {
+        "label": "HuggingFaceEmbedding",
+        "importPath": "llama_index.embeddings.huggingface",
+        "description": "llama_index.embeddings.huggingface",
+        "isExtraImport": true,
+        "detail": "llama_index.embeddings.huggingface",
+        "documentation": {}
+    },
+    {
+        "label": "DeepSeek",
+        "importPath": "llama_index.llms.deepseek",
+        "description": "llama_index.llms.deepseek",
+        "isExtraImport": true,
+        "detail": "llama_index.llms.deepseek",
+        "documentation": {}
+    },
+    {
+        "label": "DeepSeek",
+        "importPath": "llama_index.llms.deepseek",
+        "description": "llama_index.llms.deepseek",
+        "isExtraImport": true,
+        "detail": "llama_index.llms.deepseek",
+        "documentation": {}
+    },
+    {
+        "label": "TruLlama",
+        "importPath": "trulens.apps.llamaindex",
+        "description": "trulens.apps.llamaindex",
+        "isExtraImport": true,
+        "detail": "trulens.apps.llamaindex",
+        "documentation": {}
+    },
+    {
+        "label": "TruSession",
+        "importPath": "trulens.core",
+        "description": "trulens.core",
+        "isExtraImport": true,
+        "detail": "trulens.core",
+        "documentation": {}
+    },
+    {
+        "label": "Metric",
+        "importPath": "trulens.core",
+        "description": "trulens.core",
+        "isExtraImport": true,
+        "detail": "trulens.core",
+        "documentation": {}
+    },
+    {
+        "label": "Selector",
+        "importPath": "trulens.core",
+        "description": "trulens.core",
+        "isExtraImport": true,
+        "detail": "trulens.core",
+        "documentation": {}
+    },
+    {
+        "label": "run_dashboard",
+        "importPath": "trulens.dashboard",
+        "description": "trulens.dashboard",
+        "isExtraImport": true,
+        "detail": "trulens.dashboard",
+        "documentation": {}
+    },
+    {
+        "label": "OpenAI",
+        "importPath": "trulens.providers.openai",
+        "description": "trulens.providers.openai",
+        "isExtraImport": true,
+        "detail": "trulens.providers.openai",
+        "documentation": {}
+    },
+    {
+        "label": "OpenAIModel",
+        "importPath": "phoenix.evals",
+        "description": "phoenix.evals",
+        "isExtraImport": true,
+        "detail": "phoenix.evals",
+        "documentation": {}
+    },
+    {
+        "label": "phoenix",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "phoenix",
+        "description": "phoenix",
+        "detail": "phoenix",
+        "documentation": {}
+    },
+    {
+        "label": "register",
+        "importPath": "phoenix.otel",
+        "description": "phoenix.otel",
+        "isExtraImport": true,
+        "detail": "phoenix.otel",
+        "documentation": {}
+    },
+    {
+        "label": "tool",
+        "importPath": "langchain_core.tools",
+        "description": "langchain_core.tools",
+        "isExtraImport": true,
+        "detail": "langchain_core.tools",
+        "documentation": {}
+    },
+    {
+        "label": "tool",
+        "importPath": "langchain_core.tools",
+        "description": "langchain_core.tools",
+        "isExtraImport": true,
+        "detail": "langchain_core.tools",
+        "documentation": {}
+    },
+    {
+        "label": "StructuredTool",
+        "importPath": "langchain_core.tools",
+        "description": "langchain_core.tools",
+        "isExtraImport": true,
+        "detail": "langchain_core.tools",
+        "documentation": {}
+    },
+    {
+        "label": "tool",
+        "importPath": "langchain_core.tools",
+        "description": "langchain_core.tools",
+        "isExtraImport": true,
+        "detail": "langchain_core.tools",
+        "documentation": {}
+    },
+    {
+        "label": "tool",
+        "importPath": "langchain_core.tools",
+        "description": "langchain_core.tools",
+        "isExtraImport": true,
+        "detail": "langchain_core.tools",
+        "documentation": {}
+    },
+    {
+        "label": "tool",
+        "importPath": "langchain_core.tools",
+        "description": "langchain_core.tools",
+        "isExtraImport": true,
+        "detail": "langchain_core.tools",
+        "documentation": {}
+    },
+    {
+        "label": "tool",
+        "importPath": "langchain_core.tools",
+        "description": "langchain_core.tools",
+        "isExtraImport": true,
+        "detail": "langchain_core.tools",
+        "documentation": {}
+    },
+    {
+        "label": "tool",
+        "importPath": "langchain_core.tools",
+        "description": "langchain_core.tools",
+        "isExtraImport": true,
+        "detail": "langchain_core.tools",
+        "documentation": {}
+    },
+    {
+        "label": "tool",
+        "importPath": "langchain_core.tools",
+        "description": "langchain_core.tools",
+        "isExtraImport": true,
+        "detail": "langchain_core.tools",
+        "documentation": {}
+    },
+    {
+        "label": "tool",
+        "importPath": "langchain_core.tools",
+        "description": "langchain_core.tools",
+        "isExtraImport": true,
+        "detail": "langchain_core.tools",
+        "documentation": {}
+    },
+    {
+        "label": "tool",
+        "importPath": "langchain_core.tools",
+        "description": "langchain_core.tools",
+        "isExtraImport": true,
+        "detail": "langchain_core.tools",
+        "documentation": {}
+    },
+    {
+        "label": "tool",
+        "importPath": "langchain_core.tools",
+        "description": "langchain_core.tools",
+        "isExtraImport": true,
+        "detail": "langchain_core.tools",
+        "documentation": {}
+    },
+    {
+        "label": "math",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "math",
+        "description": "math",
+        "detail": "math",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic.v1",
+        "description": "pydantic.v1",
+        "isExtraImport": true,
+        "detail": "pydantic.v1",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "date",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "Enum",
+        "importPath": "enum",
+        "description": "enum",
+        "isExtraImport": true,
+        "detail": "enum",
+        "documentation": {}
+    },
+    {
+        "label": "Enum",
+        "importPath": "enum",
+        "description": "enum",
+        "isExtraImport": true,
+        "detail": "enum",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "field",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "RunnablePassthrough",
+        "importPath": "langchain_core.runnables",
+        "description": "langchain_core.runnables",
+        "isExtraImport": true,
+        "detail": "langchain_core.runnables",
+        "documentation": {}
+    },
+    {
+        "label": "RunnableParallel",
+        "importPath": "langchain_core.runnables",
+        "description": "langchain_core.runnables",
+        "isExtraImport": true,
+        "detail": "langchain_core.runnables",
+        "documentation": {}
+    },
+    {
+        "label": "HumanMessage",
+        "importPath": "langchain_core.messages",
+        "description": "langchain_core.messages",
+        "isExtraImport": true,
+        "detail": "langchain_core.messages",
+        "documentation": {}
+    },
+    {
+        "label": "AIMessage",
+        "importPath": "langchain_core.messages",
+        "description": "langchain_core.messages",
+        "isExtraImport": true,
+        "detail": "langchain_core.messages",
+        "documentation": {}
+    },
+    {
+        "label": "SystemMessage",
+        "importPath": "langchain_core.messages",
+        "description": "langchain_core.messages",
+        "isExtraImport": true,
+        "detail": "langchain_core.messages",
+        "documentation": {}
+    },
+    {
+        "label": "HumanMessage",
+        "importPath": "langchain_core.messages",
+        "description": "langchain_core.messages",
+        "isExtraImport": true,
+        "detail": "langchain_core.messages",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "hashlib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "hashlib",
+        "description": "hashlib",
+        "detail": "hashlib",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "langchain_core.pydantic_v1",
+        "description": "langchain_core.pydantic_v1",
+        "isExtraImport": true,
+        "detail": "langchain_core.pydantic_v1",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "langchain_core.pydantic_v1",
+        "description": "langchain_core.pydantic_v1",
+        "isExtraImport": true,
+        "detail": "langchain_core.pydantic_v1",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "langchain_core.pydantic_v1",
+        "description": "langchain_core.pydantic_v1",
+        "isExtraImport": true,
+        "detail": "langchain_core.pydantic_v1",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "langchain_core.pydantic_v1",
+        "description": "langchain_core.pydantic_v1",
+        "isExtraImport": true,
+        "detail": "langchain_core.pydantic_v1",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "langchain_core.pydantic_v1",
+        "description": "langchain_core.pydantic_v1",
+        "isExtraImport": true,
+        "detail": "langchain_core.pydantic_v1",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "langchain_core.pydantic_v1",
+        "description": "langchain_core.pydantic_v1",
+        "isExtraImport": true,
+        "detail": "langchain_core.pydantic_v1",
+        "documentation": {}
+    },
+    {
+        "label": "random",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "random",
+        "description": "random",
+        "detail": "random",
+        "documentation": {}
+    },
+    {
+        "label": "wraps",
+        "importPath": "functools",
+        "description": "functools",
+        "isExtraImport": true,
+        "detail": "functools",
+        "documentation": {}
+    },
+    {
+        "label": "threading",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "threading",
+        "description": "threading",
+        "detail": "threading",
+        "documentation": {}
+    },
+    {
+        "label": "create_agent",
+        "importPath": "langchain.agents",
+        "description": "langchain.agents",
+        "isExtraImport": true,
+        "detail": "langchain.agents",
+        "documentation": {}
+    },
+    {
+        "label": "create_agent",
+        "importPath": "langchain.agents",
+        "description": "langchain.agents",
+        "isExtraImport": true,
+        "detail": "langchain.agents",
+        "documentation": {}
+    },
+    {
+        "label": "MultiServerMCPClient",
+        "importPath": "langchain_mcp_adapters.client",
+        "description": "langchain_mcp_adapters.client",
+        "isExtraImport": true,
+        "detail": "langchain_mcp_adapters.client",
+        "documentation": {}
+    },
+    {
+        "label": "ChatOpenAI",
+        "importPath": "langchain_openai",
+        "description": "langchain_openai",
+        "isExtraImport": true,
+        "detail": "langchain_openai",
+        "documentation": {}
+    },
+    {
+        "label": "ChatOpenAI",
+        "importPath": "langchain_openai",
+        "description": "langchain_openai",
+        "isExtraImport": true,
+        "detail": "langchain_openai",
+        "documentation": {}
+    },
+    {
+        "label": "ChatOpenAI",
+        "importPath": "langchain_openai",
+        "description": "langchain_openai",
+        "isExtraImport": true,
+        "detail": "langchain_openai",
+        "documentation": {}
+    },
+    {
+        "label": "ChatOpenAI",
+        "importPath": "langchain_openai",
+        "description": "langchain_openai",
+        "isExtraImport": true,
+        "detail": "langchain_openai",
+        "documentation": {}
+    },
+    {
+        "label": "Agent",
+        "importPath": "browser_use",
+        "description": "browser_use",
+        "isExtraImport": true,
+        "detail": "browser_use",
+        "documentation": {}
+    },
+    {
+        "label": "ChatOpenAI",
+        "importPath": "browser_use.llm.openai.chat",
+        "description": "browser_use.llm.openai.chat",
+        "isExtraImport": true,
+        "detail": "browser_use.llm.openai.chat",
+        "documentation": {}
+    },
+    {
+        "label": "urlopen",
+        "importPath": "urllib.request",
+        "description": "urllib.request",
+        "isExtraImport": true,
+        "detail": "urllib.request",
+        "documentation": {}
+    },
+    {
+        "label": "urlopen",
+        "importPath": "urllib.request",
+        "description": "urllib.request",
+        "isExtraImport": true,
+        "detail": "urllib.request",
+        "documentation": {}
+    },
+    {
+        "label": "create_file_data",
+        "importPath": "deepagents.backends.utils",
+        "description": "deepagents.backends.utils",
+        "isExtraImport": true,
+        "detail": "deepagents.backends.utils",
+        "documentation": {}
+    },
+    {
+        "label": "create_file_data",
+        "importPath": "deepagents.backends.utils",
+        "description": "deepagents.backends.utils",
+        "isExtraImport": true,
+        "detail": "deepagents.backends.utils",
+        "documentation": {}
+    },
+    {
+        "label": "DaytonaSandbox",
+        "importPath": "langchain_daytona",
+        "description": "langchain_daytona",
+        "isExtraImport": true,
+        "detail": "langchain_daytona",
+        "documentation": {}
+    },
+    {
+        "label": "ModalSandbox",
+        "importPath": "langchain_modal",
+        "description": "langchain_modal",
+        "isExtraImport": true,
+        "detail": "langchain_modal",
+        "documentation": {}
+    },
+    {
+        "label": "ChatDeepSeek",
+        "importPath": "langchain_deepseek",
+        "description": "langchain_deepseek",
+        "isExtraImport": true,
+        "detail": "langchain_deepseek",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "logging",
+        "description": "logging",
+        "detail": "logging",
+        "documentation": {}
+    },
+    {
+        "label": "run",
+        "importPath": "uvicorn",
+        "description": "uvicorn",
+        "isExtraImport": true,
+        "detail": "uvicorn",
+        "documentation": {}
+    },
+    {
+        "label": "ChatTongyi",
+        "importPath": "langchain_community.chat_models",
+        "description": "langchain_community.chat_models",
+        "isExtraImport": true,
+        "detail": "langchain_community.chat_models",
+        "documentation": {}
+    },
+    {
+        "label": "ConsoleCallbackHandler",
+        "importPath": "langchain_core.tracers",
+        "description": "langchain_core.tracers",
+        "isExtraImport": true,
+        "detail": "langchain_core.tracers",
+        "documentation": {}
+    },
+    {
+        "label": "CBEventType",
+        "importPath": "llama_index.core.callbacks",
+        "description": "llama_index.core.callbacks",
+        "isExtraImport": true,
+        "detail": "llama_index.core.callbacks",
+        "documentation": {}
+    },
+    {
+        "label": "EventPayload",
+        "importPath": "llama_index.core.callbacks",
+        "description": "llama_index.core.callbacks",
+        "isExtraImport": true,
+        "detail": "llama_index.core.callbacks",
+        "documentation": {}
+    },
+    {
+        "label": "CallbackManager",
+        "importPath": "llama_index.core.callbacks",
+        "description": "llama_index.core.callbacks",
+        "isExtraImport": true,
+        "detail": "llama_index.core.callbacks",
+        "documentation": {}
+    },
+    {
+        "label": "LlamaDebugHandler",
+        "importPath": "llama_index.core.callbacks",
+        "description": "llama_index.core.callbacks",
+        "isExtraImport": true,
+        "detail": "llama_index.core.callbacks",
+        "documentation": {}
+    },
+    {
+        "label": "Feedback",
+        "importPath": "trulens_eval",
+        "description": "trulens_eval",
+        "isExtraImport": true,
+        "detail": "trulens_eval",
+        "documentation": {}
+    },
+    {
+        "label": "Tru",
+        "importPath": "trulens_eval",
+        "description": "trulens_eval",
+        "isExtraImport": true,
+        "detail": "trulens_eval",
+        "documentation": {}
+    },
+    {
+        "label": "TruLlama",
+        "importPath": "trulens_eval",
+        "description": "trulens_eval",
+        "isExtraImport": true,
+        "detail": "trulens_eval",
+        "documentation": {}
+    },
+    {
+        "label": "Select",
+        "importPath": "trulens_eval",
+        "description": "trulens_eval",
+        "isExtraImport": true,
+        "detail": "trulens_eval",
+        "documentation": {}
+    },
+    {
+        "label": "feedback",
+        "importPath": "trulens_eval",
+        "description": "trulens_eval",
+        "isExtraImport": true,
+        "detail": "trulens_eval",
+        "documentation": {}
+    },
+    {
+        "label": "OpenAI",
+        "importPath": "trulens_eval.feedback.provider.openai",
+        "description": "trulens_eval.feedback.provider.openai",
+        "isExtraImport": true,
+        "detail": "trulens_eval.feedback.provider.openai",
+        "documentation": {}
+    },
+    {
+        "label": "init_chat_model",
+        "importPath": "langchain_classic.chat_models",
+        "description": "langchain_classic.chat_models",
+        "isExtraImport": true,
+        "detail": "langchain_classic.chat_models",
+        "documentation": {}
+    },
+    {
+        "label": "StrOutputParser",
+        "importPath": "langchain_core.output_parsers",
+        "description": "langchain_core.output_parsers",
+        "isExtraImport": true,
+        "detail": "langchain_core.output_parsers",
+        "documentation": {}
+    },
+    {
+        "label": "ChatPromptTemplate",
+        "importPath": "langchain_core.prompts",
+        "description": "langchain_core.prompts",
+        "isExtraImport": true,
+        "detail": "langchain_core.prompts",
+        "documentation": {}
+    },
+    {
+        "label": "ChatPromptTemplate",
+        "importPath": "langchain_core.prompts",
+        "description": "langchain_core.prompts",
+        "isExtraImport": true,
+        "detail": "langchain_core.prompts",
+        "documentation": {}
+    },
+    {
+        "label": "init_model",
+        "kind": 2,
+        "importPath": "paper-project.main",
+        "description": "paper-project.main",
+        "peekOfCode": "def init_model(model_name=\"deepseek-reasoner\"):\n    model = None\n    if \"deepseek\" in model_name:\n        model = init_chat_model(\n            model=model_name,\n            api_key=os.getenv(\"DEEPSEEK_API_KEY\"),\n            base_url=\"https://api.deepseek.com/v1\"\n        )\n    elif \"qwen\" in model_name:\n        model = init_chat_model(",
+        "detail": "paper-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "generate_chart",
+        "kind": 2,
+        "importPath": "paper-project.main",
+        "description": "paper-project.main",
+        "peekOfCode": "def generate_chart(code: str, filename: str = None) -> str:\n    \"\"\"执行 Python 代码生成图表，返回图片路径（使用相对路径）\"\"\"\n    import matplotlib.pyplot as plt\n    import numpy as np\n    import warnings\n    warnings.filterwarnings('ignore')\n    # 设置更精美的图表样式\n    plt.rcParams.update({\n        'font.sans-serif': ['SimHei', 'Arial Unicode MS', 'DejaVu Sans', 'Arial'],\n        'axes.unicode_minus': False,",
+        "detail": "paper-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "insert_figure",
+        "kind": 2,
+        "importPath": "paper-project.main",
+        "description": "paper-project.main",
+        "peekOfCode": "def insert_figure(markdown_content: str, figure_path: str, caption: str = \"\") -> str:\n    \"\"\"\n    在 Markdown 中插入图表（自动处理相对路径）\n    Args:\n        markdown_content: 原有的 markdown 内容\n        figure_path: 图片文件路径\n        caption: 图片说明文字\n    Returns:\n        插入图片后的 markdown 内容，使用相对路径\n    \"\"\"",
+        "detail": "paper-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "init_agent",
+        "kind": 2,
+        "importPath": "paper-project.main",
+        "description": "paper-project.main",
+        "peekOfCode": "def init_agent(model_name):\n    model = init_model(model_name)\n    agent = create_deep_agent(\n        model=model,\n        subagents=SUB_AGENTS,\n        tools=[generate_chart, insert_figure],\n        system_prompt=\"\"\"你是一个论文写作的智能助理。请根据用户提供的论文内容，生成符合学术规范的论文，论文保存为markdown格式，论文和用到的相关图片资源保存到同一个文件夹内。\n工具使用说明：\n- 当需要生成图表时，先调用 paper-figure-agent 获取 Python 代码\n- 然后使用 generate_chart 工具执行代码生成图片",
+        "detail": "paper-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "checkpointer",
+        "kind": 5,
+        "importPath": "paper-project.main",
+        "description": "paper-project.main",
+        "peekOfCode": "checkpointer = MemorySaver()\n# 代码执行工具 - 生成图表并保存\ndef generate_chart(code: str, filename: str = None) -> str:\n    \"\"\"执行 Python 代码生成图表，返回图片路径（使用相对路径）\"\"\"\n    import matplotlib.pyplot as plt\n    import numpy as np\n    import warnings\n    warnings.filterwarnings('ignore')\n    # 设置更精美的图表样式\n    plt.rcParams.update({",
+        "detail": "paper-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "SUB_AGENTS",
+        "kind": 5,
+        "importPath": "paper-project.main",
+        "description": "paper-project.main",
+        "peekOfCode": "SUB_AGENTS = [\n    {\n        \"name\": \"paper-topic-agent\",\n        \"description\": \"根据研究方向和兴趣，提供合适的论文选题建议\",\n        \"system_prompt\": \"\"\"你是一个论文选题的智能助理。请根据用户提供的研究领域、研究兴趣和背景信息，为用户推荐合适的论文选题。\n选题要求：\n1. 具有研究价值和创新性\n2. 符合学术规范\n3. 难度适中，可操作性强\n4. 建议提供3-5个选题，并简要说明每个选题的研究意义\"\"\"",
+        "detail": "paper-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "x",
+        "kind": 5,
+        "importPath": "paper-project.main",
+        "description": "paper-project.main",
+        "peekOfCode": "x = np.array([...])\ny = np.array([...])\n# 创建图表\nplt.figure(figsize=(10, 6))\nplt.plot(x, y, 'b-', linewidth=2, label='数据')\nplt.xlabel('X轴标签')\nplt.ylabel('Y轴标签')\nplt.title('图表标题')\nplt.legend()\nplt.grid(True, alpha=0.3)",
+        "detail": "paper-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "y",
+        "kind": 5,
+        "importPath": "paper-project.main",
+        "description": "paper-project.main",
+        "peekOfCode": "y = np.array([...])\n# 创建图表\nplt.figure(figsize=(10, 6))\nplt.plot(x, y, 'b-', linewidth=2, label='数据')\nplt.xlabel('X轴标签')\nplt.ylabel('Y轴标签')\nplt.title('图表标题')\nplt.legend()\nplt.grid(True, alpha=0.3)\nplt.savefig('figure_name.png', dpi=300, bbox_inches='tight')",
+        "detail": "paper-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "get_evaluation_model",
+        "kind": 2,
+        "importPath": "rag-project.deep-eval",
+        "description": "rag-project.deep-eval",
+        "peekOfCode": "def get_evaluation_model(force_mock=False, force_local=False):\n    \"\"\"获取评估模型\n    Args:\n        force_mock: 强制使用模拟模式\n        force_local: 强制使用本地 Ollama 模型\n    \"\"\"\n    # 强制模拟模式\n    if force_mock:\n        print(\"强制使用模拟评估模式\")\n        return None",
+        "detail": "rag-project.deep-eval",
+        "documentation": {}
+    },
+    {
+        "label": "create_test_case",
+        "kind": 2,
+        "importPath": "rag-project.deep-eval",
+        "description": "rag-project.deep-eval",
+        "peekOfCode": "def create_test_case(test_data: Dict) -> LLMTestCase:\n    \"\"\"根据测试数据创建 LLMTestCase\"\"\"\n    return LLMTestCase(\n        input=test_data[\"query\"],\n        actual_output=test_data.get(\"actual_output\", \"\"),\n        expected_output=test_data[\"expected_output\"],\n        context=test_data.get(\"contexts\", [])\n    )\nasync def evaluate_single_test_case(test_case_data: Dict, force_mock: bool = False, force_local: bool = False) -> Dict[str, Any]:\n    \"\"\"评估单个测试用例",
+        "detail": "rag-project.deep-eval",
+        "documentation": {}
+    },
+    {
+        "label": "generate_report",
+        "kind": 2,
+        "importPath": "rag-project.deep-eval",
+        "description": "rag-project.deep-eval",
+        "peekOfCode": "def generate_report(results: List[Dict[str, Any]], output_file: str = \"deepeval_report.json\"):\n    \"\"\"生成评估报告\"\"\"\n    report = {\n        \"summary\": {\n            \"total_tests\": len(results),\n            \"passed_tests\": sum(1 for r in results if all(m[\"success\"] for m in r[\"metrics\"].values())),\n            \"average_overall_score\": sum(r[\"overall_score\"] for r in results) / len(results) if results else 0,\n            \"average_metric_scores\": {}\n        },\n        \"detailed_results\": results",
+        "detail": "rag-project.deep-eval",
+        "documentation": {}
+    },
+    {
+        "label": "DEEPSEEK_API_KEY",
+        "kind": 5,
+        "importPath": "rag-project.deep-eval",
+        "description": "rag-project.deep-eval",
+        "peekOfCode": "DEEPSEEK_API_KEY = os.getenv(\"DEEPSEEK_API_KEY\")\nOPENAI_API_KEY = os.getenv(\"OPENAI_API_KEY\")\ndef get_evaluation_model(force_mock=False, force_local=False):\n    \"\"\"获取评估模型\n    Args:\n        force_mock: 强制使用模拟模式\n        force_local: 强制使用本地 Ollama 模型\n    \"\"\"\n    # 强制模拟模式\n    if force_mock:",
+        "detail": "rag-project.deep-eval",
+        "documentation": {}
+    },
+    {
+        "label": "OPENAI_API_KEY",
+        "kind": 5,
+        "importPath": "rag-project.deep-eval",
+        "description": "rag-project.deep-eval",
+        "peekOfCode": "OPENAI_API_KEY = os.getenv(\"OPENAI_API_KEY\")\ndef get_evaluation_model(force_mock=False, force_local=False):\n    \"\"\"获取评估模型\n    Args:\n        force_mock: 强制使用模拟模式\n        force_local: 强制使用本地 Ollama 模型\n    \"\"\"\n    # 强制模拟模式\n    if force_mock:\n        print(\"强制使用模拟评估模式\")",
+        "detail": "rag-project.deep-eval",
+        "documentation": {}
+    },
+    {
+        "label": "TEST_CASES",
+        "kind": 5,
+        "importPath": "rag-project.deep-eval",
+        "description": "rag-project.deep-eval",
+        "peekOfCode": "TEST_CASES = [\n    {\n        \"id\": 1,\n        \"query\": \"中国改革开放开始于哪一年？\",\n        \"expected_output\": \"中国改革开放开始于1978年。\",\n        \"contexts\": [\n            \"1978年，中国共产党第十一届三中全会召开，标志着改革开放的开始。\",\n            \"改革开放政策推动了中国经济从计划经济向市场经济的转型。\"\n        ]\n    },",
+        "detail": "rag-project.deep-eval",
+        "documentation": {}
+    },
+    {
+        "label": "QueryRequest",
+        "kind": 6,
+        "importPath": "rag-project.main",
+        "description": "rag-project.main",
+        "peekOfCode": "class QueryRequest(BaseModel):\n    query: str\n    similarity_top_k: Optional[int] = 10\n    enable_evaluation: Optional[bool] = False\nclass QueryResponse(BaseModel):\n    answer: str\n    source_nodes: list[dict]\n    evaluation: Optional[dict] = None\n@app.post(\"/query\", response_model=QueryResponse)\nasync def query_documents(request: QueryRequest):",
+        "detail": "rag-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "QueryResponse",
+        "kind": 6,
+        "importPath": "rag-project.main",
+        "description": "rag-project.main",
+        "peekOfCode": "class QueryResponse(BaseModel):\n    answer: str\n    source_nodes: list[dict]\n    evaluation: Optional[dict] = None\n@app.post(\"/query\", response_model=QueryResponse)\nasync def query_documents(request: QueryRequest):\n    try:\n        query_engine = index.as_query_engine(similarity_top_k=request.similarity_top_k)\n        response = query_engine.query(request.query)\n        # evaluator_response(query=request.query,target_response=response)",
+        "detail": "rag-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "evaluator_response",
+        "kind": 2,
+        "importPath": "rag-project.main",
+        "description": "rag-project.main",
+        "peekOfCode": "def evaluator_response(*,query:str,target_response: Response | StreamingResponse | None):\n    node_list = [node.get_content() for node in target_response.source_nodes]\n    eval_result =  response_evaluator.evaluate(\n        response=target_response.response,\n        contexts=node_list,\n        query=query\n    )\n    # 4. 查看评估结果\n    print(f\"评估得分: {eval_result.score:.4f}\")\n    print(f\"评估反馈: {eval_result.feedback}\")",
+        "detail": "rag-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "provider",
+        "kind": 5,
+        "importPath": "rag-project.main",
+        "description": "rag-project.main",
+        "peekOfCode": "provider = OpenAI(model_engine=\"deepseek-chat\",api_key=os.getenv(\"DEEPSEEK_API_KEY\"),base_url=\"https://api.deepseek.com/v1\")\n# Define a groundedness metric\nf_groundedness = Metric(\n    implementation=provider.groundedness_measure_with_cot_reasons,\n    name=\"Groundedness\",\n    selectors={\n        \"source\": Selector.select_context(collect_list=True),\n        \"statement\": Selector.select_record_output(),\n    },\n)",
+        "detail": "rag-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "f_groundedness",
+        "kind": 5,
+        "importPath": "rag-project.main",
+        "description": "rag-project.main",
+        "peekOfCode": "f_groundedness = Metric(\n    implementation=provider.groundedness_measure_with_cot_reasons,\n    name=\"Groundedness\",\n    selectors={\n        \"source\": Selector.select_context(collect_list=True),\n        \"statement\": Selector.select_record_output(),\n    },\n)\n# Question/answer relevance between overall question and answer.\nf_answer_relevance = Metric(",
+        "detail": "rag-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "f_answer_relevance",
+        "kind": 5,
+        "importPath": "rag-project.main",
+        "description": "rag-project.main",
+        "peekOfCode": "f_answer_relevance = Metric(\n    implementation=provider.relevance_with_cot_reasons,\n    name=\"Answer Relevance\",\n    selectors={\n        \"prompt\": Selector.select_record_input(),\n        \"response\": Selector.select_record_output(),\n    },\n)\n# Context relevance between question and each context chunk.\nf_context_relevance = Metric(",
+        "detail": "rag-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "f_context_relevance",
+        "kind": 5,
+        "importPath": "rag-project.main",
+        "description": "rag-project.main",
+        "peekOfCode": "f_context_relevance = Metric(\n    implementation=provider.context_relevance_with_cot_reasons,\n    name=\"Context Relevance\",\n    selectors={\n        \"question\": Selector.select_record_input(),\n        \"context\": Selector.select_context(collect_list=False),\n    },\n    agg=np.mean,  # choose a different aggregation method if you wish\n)\nresponse_evaluator = ResponseEvaluator(llm=DeepSeek(model=\"deepseek-chat\",temperature=1))",
+        "detail": "rag-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "response_evaluator",
+        "kind": 5,
+        "importPath": "rag-project.main",
+        "description": "rag-project.main",
+        "peekOfCode": "response_evaluator = ResponseEvaluator(llm=DeepSeek(model=\"deepseek-chat\",temperature=1))\ndef evaluator_response(*,query:str,target_response: Response | StreamingResponse | None):\n    node_list = [node.get_content() for node in target_response.source_nodes]\n    eval_result =  response_evaluator.evaluate(\n        response=target_response.response,\n        contexts=node_list,\n        query=query\n    )\n    # 4. 查看评估结果\n    print(f\"评估得分: {eval_result.score:.4f}\")",
+        "detail": "rag-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "Settings.llm",
+        "kind": 5,
+        "importPath": "rag-project.main",
+        "description": "rag-project.main",
+        "peekOfCode": "Settings.llm = DeepSeek(model=\"deepseek-chat\",temperature=1)\nSettings.embed_model = HuggingFaceEmbedding(model_name=\"BAAI/bge-small-zh-v1.5\",show_progress_bar=True,cache_folder=\"embedding-cache\")\npaper_vector_store_path = Path(\"china-40-vector-store\")\npaper_vector_store_index = \"china-40-vector-index\"\nindex = None\nif  not Path(paper_vector_store_path).exists():\n    documents = SimpleDirectoryReader(input_dir=\"data\").load_data()\n    index = VectorStoreIndex.from_documents(documents,show_progress=True,transformations=[SentenceSplitter(chunk_size=1024,chunk_overlap=150)])\n    index.set_index_id(paper_vector_store_index)\n    index.storage_context.persist(persist_dir=paper_vector_store_path)",
+        "detail": "rag-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "Settings.embed_model",
+        "kind": 5,
+        "importPath": "rag-project.main",
+        "description": "rag-project.main",
+        "peekOfCode": "Settings.embed_model = HuggingFaceEmbedding(model_name=\"BAAI/bge-small-zh-v1.5\",show_progress_bar=True,cache_folder=\"embedding-cache\")\npaper_vector_store_path = Path(\"china-40-vector-store\")\npaper_vector_store_index = \"china-40-vector-index\"\nindex = None\nif  not Path(paper_vector_store_path).exists():\n    documents = SimpleDirectoryReader(input_dir=\"data\").load_data()\n    index = VectorStoreIndex.from_documents(documents,show_progress=True,transformations=[SentenceSplitter(chunk_size=1024,chunk_overlap=150)])\n    index.set_index_id(paper_vector_store_index)\n    index.storage_context.persist(persist_dir=paper_vector_store_path)\nelse:",
+        "detail": "rag-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "paper_vector_store_path",
+        "kind": 5,
+        "importPath": "rag-project.main",
+        "description": "rag-project.main",
+        "peekOfCode": "paper_vector_store_path = Path(\"china-40-vector-store\")\npaper_vector_store_index = \"china-40-vector-index\"\nindex = None\nif  not Path(paper_vector_store_path).exists():\n    documents = SimpleDirectoryReader(input_dir=\"data\").load_data()\n    index = VectorStoreIndex.from_documents(documents,show_progress=True,transformations=[SentenceSplitter(chunk_size=1024,chunk_overlap=150)])\n    index.set_index_id(paper_vector_store_index)\n    index.storage_context.persist(persist_dir=paper_vector_store_path)\nelse:\n    storage_context = StorageContext.from_defaults(persist_dir=str(paper_vector_store_path))",
+        "detail": "rag-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "paper_vector_store_index",
+        "kind": 5,
+        "importPath": "rag-project.main",
+        "description": "rag-project.main",
+        "peekOfCode": "paper_vector_store_index = \"china-40-vector-index\"\nindex = None\nif  not Path(paper_vector_store_path).exists():\n    documents = SimpleDirectoryReader(input_dir=\"data\").load_data()\n    index = VectorStoreIndex.from_documents(documents,show_progress=True,transformations=[SentenceSplitter(chunk_size=1024,chunk_overlap=150)])\n    index.set_index_id(paper_vector_store_index)\n    index.storage_context.persist(persist_dir=paper_vector_store_path)\nelse:\n    storage_context = StorageContext.from_defaults(persist_dir=str(paper_vector_store_path))\n    index = load_index_from_storage(storage_context=storage_context, index_id=paper_vector_store_index)",
+        "detail": "rag-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "index",
+        "kind": 5,
+        "importPath": "rag-project.main",
+        "description": "rag-project.main",
+        "peekOfCode": "index = None\nif  not Path(paper_vector_store_path).exists():\n    documents = SimpleDirectoryReader(input_dir=\"data\").load_data()\n    index = VectorStoreIndex.from_documents(documents,show_progress=True,transformations=[SentenceSplitter(chunk_size=1024,chunk_overlap=150)])\n    index.set_index_id(paper_vector_store_index)\n    index.storage_context.persist(persist_dir=paper_vector_store_path)\nelse:\n    storage_context = StorageContext.from_defaults(persist_dir=str(paper_vector_store_path))\n    index = load_index_from_storage(storage_context=storage_context, index_id=paper_vector_store_index)\napp = FastAPI(title=\"论文查询服务\", description=\"基于 LlamaIndex 的文档问答服务\")",
+        "detail": "rag-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "rag-project.main",
+        "description": "rag-project.main",
+        "peekOfCode": "app = FastAPI(title=\"论文查询服务\", description=\"基于 LlamaIndex 的文档问答服务\")\nclass QueryRequest(BaseModel):\n    query: str\n    similarity_top_k: Optional[int] = 10\n    enable_evaluation: Optional[bool] = False\nclass QueryResponse(BaseModel):\n    answer: str\n    source_nodes: list[dict]\n    evaluation: Optional[dict] = None\n@app.post(\"/query\", response_model=QueryResponse)",
+        "detail": "rag-project.main",
+        "documentation": {}
+    },
+    {
+        "label": "PhoenixEvaluator",
+        "kind": 6,
+        "importPath": "rag-project.phoenix_eval_config",
+        "description": "rag-project.phoenix_eval_config",
+        "peekOfCode": "class PhoenixEvaluator:\n    def __init__(self):\n        self.eval_model = OpenAIModel(\n            model=\"deepseek-chat\",\n            api_key=os.getenv(\"DEEPSEEK_API_KEY\"),\n            base_url=\"https://api.deepseek.com/v1\"\n        )\n        # 初始化Phoenix\n        self.px_client = px.Client()\n        # 启动本地 Phoenix UI",
+        "detail": "rag-project.phoenix_eval_config",
+        "documentation": {}
+    },
+    {
+        "label": "SkillRegistry",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_01_first_skill",
+        "description": "test-workspace.lessons.lesson_01_first_skill",
+        "peekOfCode": "class SkillRegistry:\n    \"\"\"Skill 注册表\"\"\"\n    def __init__(self):\n        self.skills = {}\n    def register(self, name: str, skill):\n        \"\"\"注册 Skill\"\"\"\n        self.skills[name] = skill\n        print(f\"✅ Skill '{name}' 已注册\")\n    def get(self, name: str):\n        \"\"\"获取 Skill\"\"\"",
+        "detail": "test-workspace.lessons.lesson_01_first_skill",
+        "documentation": {}
+    },
+    {
+        "label": "add_numbers",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_01_first_skill",
+        "description": "test-workspace.lessons.lesson_01_first_skill",
+        "peekOfCode": "def add_numbers(a: float, b: float) -> float:\n    \"\"\"\n    将两个数字相加\n    Args:\n        a: 第一个数字\n        b: 第二个数字\n    Returns:\n        两个数字的和\n    \"\"\"\n    return a + b",
+        "detail": "test-workspace.lessons.lesson_01_first_skill",
+        "documentation": {}
+    },
+    {
+        "label": "multiply_numbers",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_01_first_skill",
+        "description": "test-workspace.lessons.lesson_01_first_skill",
+        "peekOfCode": "def multiply_numbers(a: float, b: float) -> float:\n    \"\"\"\n    将两个数字相乘\n    Args:\n        a: 第一个数字\n        b: 第二个数字\n    Returns:\n        两个数字的乘积\n    \"\"\"\n    return a * b",
+        "detail": "test-workspace.lessons.lesson_01_first_skill",
+        "documentation": {}
+    },
+    {
+        "label": "calculate_circle_area",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_01_first_skill",
+        "description": "test-workspace.lessons.lesson_01_first_skill",
+        "peekOfCode": "def calculate_circle_area(radius: float) -> float:\n    \"\"\"\n    计算圆的面积\n    Args:\n        radius: 圆的半径\n    Returns:\n        圆的面积\n    Raises:\n        ValueError: 当半径为负数时\n    \"\"\"",
+        "detail": "test-workspace.lessons.lesson_01_first_skill",
+        "documentation": {}
+    },
+    {
+        "label": "calculate_circle_circumference",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_01_first_skill",
+        "description": "test-workspace.lessons.lesson_01_first_skill",
+        "peekOfCode": "def calculate_circle_circumference(radius: float) -> float:\n    \"\"\"\n    计算圆的周长\n    Args:\n        radius: 圆的半径\n    Returns:\n        圆的周长\n    \"\"\"\n    if radius < 0:\n        raise ValueError(\"半径不能为负数\")",
+        "detail": "test-workspace.lessons.lesson_01_first_skill",
+        "documentation": {}
+    },
+    {
+        "label": "power",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_01_first_skill",
+        "description": "test-workspace.lessons.lesson_01_first_skill",
+        "peekOfCode": "def power(base: float, exponent: float = 2.0) -> float:\n    \"\"\"\n    计算数字的幂\n    Args:\n        base: 底数\n        exponent: 指数，默认为 2（平方）\n    Returns:\n        计算结果\n    \"\"\"\n    return base ** exponent",
+        "detail": "test-workspace.lessons.lesson_01_first_skill",
+        "documentation": {}
+    },
+    {
+        "label": "calculate_rectangle_area",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_01_first_skill",
+        "description": "test-workspace.lessons.lesson_01_first_skill",
+        "peekOfCode": "def calculate_rectangle_area(length: float, width: float) -> dict:\n    \"\"\"\n    计算矩形的面积并返回详细信息\n    Args:\n        length: 长度\n        width: 宽度\n    Returns:\n        包含面积、周长和对角线长度的字典\n    \"\"\"\n    area = length * width",
+        "detail": "test-workspace.lessons.lesson_01_first_skill",
+        "documentation": {}
+    },
+    {
+        "label": "example_1_basic_usage",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_01_first_skill",
+        "description": "test-workspace.lessons.lesson_01_first_skill",
+        "peekOfCode": "def example_1_basic_usage():\n    \"\"\"示例 1: 基本 Skill 使用\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 1: 基本数学计算 Skill\")\n    print(\"=\"*60)\n    # 直接调用 Skill\n    result = add_numbers.invoke({\"a\": 5, \"b\": 3})\n    print(f\"5 + 3 = {result}\")\n    result = multiply_numbers.invoke({\"a\": 4, \"b\": 7})\n    print(f\"4 × 7 = {result}\")",
+        "detail": "test-workspace.lessons.lesson_01_first_skill",
+        "documentation": {}
+    },
+    {
+        "label": "example_2_optional_params",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_01_first_skill",
+        "description": "test-workspace.lessons.lesson_01_first_skill",
+        "peekOfCode": "def example_2_optional_params():\n    \"\"\"示例 2: 带可选参数的 Skill\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 2: 带可选参数的 Skill\")\n    print(\"=\"*60)\n    # 使用默认参数\n    result1 = power.invoke({\"base\": 5})\n    print(f\"5 的平方 = {result1}\")\n    # 指定指数\n    result2 = power.invoke({\"base\": 2, \"exponent\": 10})",
+        "detail": "test-workspace.lessons.lesson_01_first_skill",
+        "documentation": {}
+    },
+    {
+        "label": "example_3_complex_output",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_01_first_skill",
+        "description": "test-workspace.lessons.lesson_01_first_skill",
+        "peekOfCode": "def example_3_complex_output():\n    \"\"\"示例 3: 复杂输出格式\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 3: 复杂输出格式的 Skill\")\n    print(\"=\"*60)\n    result = calculate_rectangle_area.invoke({\"length\": 6, \"width\": 4})\n    print(f\"\\n矩形信息 (6 × 4):\")\n    print(f\"  面积: {result['area']}\")\n    print(f\"  周长: {result['perimeter']}\")\n    print(f\"  对角线: {result['diagonal']:.2f}\")",
+        "detail": "test-workspace.lessons.lesson_01_first_skill",
+        "documentation": {}
+    },
+    {
+        "label": "example_4_skill_registry",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_01_first_skill",
+        "description": "test-workspace.lessons.lesson_01_first_skill",
+        "peekOfCode": "def example_4_skill_registry():\n    \"\"\"示例 4: 使用 Skill 注册表\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 4: Skill 注册表管理\")\n    print(\"=\"*60)\n    # 创建注册表\n    registry = SkillRegistry()\n    # 注册 Skills\n    registry.register(\"add\", add_numbers)\n    registry.register(\"multiply\", multiply_numbers)",
+        "detail": "test-workspace.lessons.lesson_01_first_skill",
+        "documentation": {}
+    },
+    {
+        "label": "example_5_error_handling",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_01_first_skill",
+        "description": "test-workspace.lessons.lesson_01_first_skill",
+        "peekOfCode": "def example_5_error_handling():\n    \"\"\"示例 5: 错误处理\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 5: Skill 错误处理\")\n    print(\"=\"*60)\n    try:\n        # 尝试用负半径计算圆面积\n        result = calculate_circle_area.invoke({\"radius\": -5})\n    except Exception as e:\n        print(f\"❌ 捕获到错误: {e}\")",
+        "detail": "test-workspace.lessons.lesson_01_first_skill",
+        "documentation": {}
+    },
+    {
+        "label": "example_6_skill_metadata",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_01_first_skill",
+        "description": "test-workspace.lessons.lesson_01_first_skill",
+        "peekOfCode": "def example_6_skill_metadata():\n    \"\"\"示例 6: 访问 Skill 元数据\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 6: Skill 元数据\")\n    print(\"=\"*60)\n    # 访问 Skill 的名称\n    print(f\"Skill 名称: {add_numbers.name}\")\n    # 访问 Skill 的描述\n    print(f\"Skill 描述: {add_numbers.description}\")\n    # 访问 Skill 的参数信息",
+        "detail": "test-workspace.lessons.lesson_01_first_skill",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_01_first_skill",
+        "description": "test-workspace.lessons.lesson_01_first_skill",
+        "peekOfCode": "def main():\n    \"\"\"运行所有示例\"\"\"\n    print(\"\\n\" + \"🎓\".center(60, \"=\"))\n    print(\"Lesson 1: 创建第一个 Skill\".center(60))\n    print(\"\".center(60, \"=\"))\n    # 运行示例\n    example_1_basic_usage()\n    example_2_optional_params()\n    example_3_complex_output()\n    example_4_skill_registry()",
+        "detail": "test-workspace.lessons.lesson_01_first_skill",
+        "documentation": {}
+    },
+    {
+        "label": "WeatherQuery",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_02_langchain_tools",
+        "description": "test-workspace.lessons.lesson_02_langchain_tools",
+        "peekOfCode": "class WeatherQuery(BaseModel):\n    \"\"\"天气查询参数\"\"\"\n    city: str = Field(description=\"城市名称，例如：北京、上海\")\n    days: int = Field(default=1, ge=1, le=7, description=\"查询天数，1-7天\")\nclass CalculationInput(BaseModel):\n    \"\"\"计算输入参数\"\"\"\n    operation: str = Field(description=\"运算类型：add, subtract, multiply, divide\")\n    a: float = Field(description=\"第一个数字\")\n    b: float = Field(description=\"第二个数字\")\nclass MovieSearch(BaseModel):",
+        "detail": "test-workspace.lessons.lesson_02_langchain_tools",
+        "documentation": {}
+    },
+    {
+        "label": "CalculationInput",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_02_langchain_tools",
+        "description": "test-workspace.lessons.lesson_02_langchain_tools",
+        "peekOfCode": "class CalculationInput(BaseModel):\n    \"\"\"计算输入参数\"\"\"\n    operation: str = Field(description=\"运算类型：add, subtract, multiply, divide\")\n    a: float = Field(description=\"第一个数字\")\n    b: float = Field(description=\"第二个数字\")\nclass MovieSearch(BaseModel):\n    \"\"\"电影搜索参数\"\"\"\n    title: Optional[str] = Field(default=None, description=\"电影标题\")\n    genre: Optional[str] = Field(default=None, description=\"电影类型\")\n    year: Optional[int] = Field(default=None, description=\"上映年份\")",
+        "detail": "test-workspace.lessons.lesson_02_langchain_tools",
+        "documentation": {}
+    },
+    {
+        "label": "MovieSearch",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_02_langchain_tools",
+        "description": "test-workspace.lessons.lesson_02_langchain_tools",
+        "peekOfCode": "class MovieSearch(BaseModel):\n    \"\"\"电影搜索参数\"\"\"\n    title: Optional[str] = Field(default=None, description=\"电影标题\")\n    genre: Optional[str] = Field(default=None, description=\"电影类型\")\n    year: Optional[int] = Field(default=None, description=\"上映年份\")\n# ========== 使用 Pydantic 模型的 Tool ==========\n@tool(args_schema=WeatherQuery)\ndef get_weather(query: WeatherQuery) -> str:\n    \"\"\"\n    查询指定城市的天气预报",
+        "detail": "test-workspace.lessons.lesson_02_langchain_tools",
+        "documentation": {}
+    },
+    {
+        "label": "ToolCollection",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_02_langchain_tools",
+        "description": "test-workspace.lessons.lesson_02_langchain_tools",
+        "peekOfCode": "class ToolCollection:\n    \"\"\"工具集合管理器\"\"\"\n    def __init__(self):\n        self.tools = {}\n    def add_tool(self, tool_instance):\n        \"\"\"添加工具\"\"\"\n        self.tools[tool_instance.name] = tool_instance\n        print(f\"✅ 工具 '{tool_instance.name}' 已添加\")\n    def get_tool(self, name: str):\n        \"\"\"获取工具\"\"\"",
+        "detail": "test-workspace.lessons.lesson_02_langchain_tools",
+        "documentation": {}
+    },
+    {
+        "label": "get_weather",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_02_langchain_tools",
+        "description": "test-workspace.lessons.lesson_02_langchain_tools",
+        "peekOfCode": "def get_weather(query: WeatherQuery) -> str:\n    \"\"\"\n    查询指定城市的天气预报\n    Args:\n        query: 天气查询参数，包含城市名称和天数\n    Returns:\n        天气信息字符串\n    \"\"\"\n    # 这里模拟天气数据，实际应用中可以调用真实的天气 API\n    weather_data = {",
+        "detail": "test-workspace.lessons.lesson_02_langchain_tools",
+        "documentation": {}
+    },
+    {
+        "label": "calculate_operation",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_02_langchain_tools",
+        "description": "test-workspace.lessons.lesson_02_langchain_tools",
+        "peekOfCode": "def calculate_operation(params: dict) -> str:\n    \"\"\"执行四则运算\"\"\"\n    operation = params[\"operation\"]\n    a = params[\"a\"]\n    b = params[\"b\"]\n    operations = {\n        \"add\": lambda x, y: x + y,\n        \"subtract\": lambda x, y: x - y,\n        \"multiply\": lambda x, y: x * y,\n        \"divide\": lambda x, y: x / y if y != 0 else \"除数不能为零\"",
+        "detail": "test-workspace.lessons.lesson_02_langchain_tools",
+        "documentation": {}
+    },
+    {
+        "label": "example_1_basic_tool",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_02_langchain_tools",
+        "description": "test-workspace.lessons.lesson_02_langchain_tools",
+        "peekOfCode": "def example_1_basic_tool():\n    \"\"\"示例 1: 基本工具使用\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 1: 使用 Pydantic 模型的工具\")\n    print(\"=\"*60)\n    # 创建查询对象\n    query = WeatherQuery(city=\"北京\", days=3)\n    # 调用工具\n    result = get_weather.invoke({\"query\": query})\n    print(result)",
+        "detail": "test-workspace.lessons.lesson_02_langchain_tools",
+        "documentation": {}
+    },
+    {
+        "label": "example_2_structured_tool",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_02_langchain_tools",
+        "description": "test-workspace.lessons.lesson_02_langchain_tools",
+        "peekOfCode": "def example_2_structured_tool():\n    \"\"\"示例 2: StructuredTool 使用\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 2: StructuredTool 使用\")\n    print(\"=\"*60)\n    # 计算示例\n    result1 = calculator.invoke({\"operation\": \"add\", \"a\": 10, \"b\": 20})\n    print(result1)\n    result2 = calculator.invoke({\"operation\": \"multiply\", \"a\": 5, \"b\": 6})\n    print(result2)",
+        "detail": "test-workspace.lessons.lesson_02_langchain_tools",
+        "documentation": {}
+    },
+    {
+        "label": "example_3_tool_collection",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_02_langchain_tools",
+        "description": "test-workspace.lessons.lesson_02_langchain_tools",
+        "peekOfCode": "def example_3_tool_collection():\n    \"\"\"示例 3: 工具集合管理\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 3: 工具集合管理\")\n    print(\"=\"*60)\n    # 创建工具集合\n    collection = ToolCollection()\n    # 添加工具\n    collection.add_tool(get_weather)\n    collection.add_tool(calculator)",
+        "detail": "test-workspace.lessons.lesson_02_langchain_tools",
+        "documentation": {}
+    },
+    {
+        "label": "example_4_tool_metadata",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_02_langchain_tools",
+        "description": "test-workspace.lessons.lesson_02_langchain_tools",
+        "peekOfCode": "def example_4_tool_metadata():\n    \"\"\"示例 4: 工具元数据\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 4: 工具元数据\")\n    print(\"=\"*60)\n    print(f\"工具名称: {get_weather.name}\")\n    print(f\"工具描述: {get_weather.description}\")\n    print(f\"参数模式:\")\n    schema = get_weather.args_schema.schema()\n    print(json.dumps(schema, indent=2, ensure_ascii=False))",
+        "detail": "test-workspace.lessons.lesson_02_langchain_tools",
+        "documentation": {}
+    },
+    {
+        "label": "example_5_error_handling",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_02_langchain_tools",
+        "description": "test-workspace.lessons.lesson_02_langchain_tools",
+        "peekOfCode": "def example_5_error_handling():\n    \"\"\"示例 5: 错误处理\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 5: 错误处理\")\n    print(\"=\"*60)\n    # 测试除以零\n    try:\n        result = calculator.invoke({\"operation\": \"divide\", \"a\": 10, \"b\": 0})\n        print(result)\n    except Exception as e:",
+        "detail": "test-workspace.lessons.lesson_02_langchain_tools",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_02_langchain_tools",
+        "description": "test-workspace.lessons.lesson_02_langchain_tools",
+        "peekOfCode": "def main():\n    \"\"\"运行所有示例\"\"\"\n    print(\"\\n\" + \"🎓\".center(60, \"=\"))\n    print(\"Lesson 2: LangChain Tool 体系深入\".center(60))\n    print(\"\".center(60, \"=\"))\n    # 运行示例\n    example_1_basic_tool()\n    example_2_structured_tool()\n    example_3_tool_collection()\n    example_4_tool_metadata()",
+        "detail": "test-workspace.lessons.lesson_02_langchain_tools",
+        "documentation": {}
+    },
+    {
+        "label": "calculator",
+        "kind": 5,
+        "importPath": "test-workspace.lessons.lesson_02_langchain_tools",
+        "description": "test-workspace.lessons.lesson_02_langchain_tools",
+        "peekOfCode": "calculator = StructuredTool.from_function(\n    func=calculate_operation,\n    name=\"calculator\",\n    description=\"执行基本的四则运算：add（加）、subtract（减）、multiply（乘）、divide（除）\",\n    args_schema=CalculationInput\n)\n# ========== 异步 Tool ==========\n@tool\nasync def async_get_user_info(user_id: int) -> dict:\n    \"\"\"",
+        "detail": "test-workspace.lessons.lesson_02_langchain_tools",
+        "documentation": {}
+    },
+    {
+        "label": "SimpleCalcInput",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_03_parameters",
+        "description": "test-workspace.lessons.lesson_03_parameters",
+        "peekOfCode": "class SimpleCalcInput(BaseModel):\n    \"\"\"简单计算输入\"\"\"\n    a: float = Field(description=\"第一个数字\", gt=-1000, lt=1000)\n    b: float = Field(description=\"第二个数字\", gt=-1000, lt=1000)\n    operation: Literal[\"add\", \"subtract\", \"multiply\", \"divide\"] = Field(\n        description=\"运算类型\"\n    )\n@tool(args_schema=SimpleCalcInput)\ndef calculate_with_validation(params: SimpleCalcInput) -> str:\n    \"\"\"带参数验证的计算工具\"\"\"",
+        "detail": "test-workspace.lessons.lesson_03_parameters",
+        "documentation": {}
+    },
+    {
+        "label": "MovieSearchInput",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_03_parameters",
+        "description": "test-workspace.lessons.lesson_03_parameters",
+        "peekOfCode": "class MovieSearchInput(BaseModel):\n    \"\"\"电影搜索输入\"\"\"\n    title: Optional[str] = Field(default=None, description=\"电影标题\")\n    genre: Optional[str] = Field(default=None, description=\"电影类型\")\n    year: Optional[int] = Field(default=None, description=\"上映年份\")\n    min_rating: float = Field(default=7.0, ge=0, le=10, description=\"最低评分\")\n    limit: int = Field(default=10, ge=1, le=100, description=\"返回结果数量\")\n@tool(args_schema=MovieSearchInput)\ndef search_movies(params: MovieSearchInput) -> str:\n    \"\"\"搜索电影\"\"\"",
+        "detail": "test-workspace.lessons.lesson_03_parameters",
+        "documentation": {}
+    },
+    {
+        "label": "FlightPreferences",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_03_parameters",
+        "description": "test-workspace.lessons.lesson_03_parameters",
+        "peekOfCode": "class FlightPreferences(BaseModel):\n    \"\"\"航班偏好\"\"\"\n    class_type: Literal[\"economy\", \"business\", \"first\"] = Field(\n        default=\"economy\",\n        description=\"舱位等级\"\n    )\n    direct_flight: bool = Field(default=True, description=\"是否直飞\")\n    max_stops: int = Field(default=1, ge=0, le=3, description=\"最大中转次数\")\nclass FlightSearchInput(BaseModel):\n    \"\"\"航班搜索输入\"\"\"",
+        "detail": "test-workspace.lessons.lesson_03_parameters",
+        "documentation": {}
+    },
+    {
+        "label": "FlightSearchInput",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_03_parameters",
+        "description": "test-workspace.lessons.lesson_03_parameters",
+        "peekOfCode": "class FlightSearchInput(BaseModel):\n    \"\"\"航班搜索输入\"\"\"\n    origin: str = Field(description=\"出发城市\")\n    destination: str = Field(description=\"目的城市\")\n    departure_date: date = Field(description=\"出发日期\")\n    return_date: Optional[date] = Field(default=None, description=\"返程日期\")\n    passengers: int = Field(default=1, ge=1, le=9, description=\"乘客人数\")\n    preferences: Optional[FlightPreferences] = Field(default=None, description=\"航班偏好\")\n@tool(args_schema=FlightSearchInput)\ndef search_flights(params: FlightSearchInput) -> str:",
+        "detail": "test-workspace.lessons.lesson_03_parameters",
+        "documentation": {}
+    },
+    {
+        "label": "UserRegistrationInput",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_03_parameters",
+        "description": "test-workspace.lessons.lesson_03_parameters",
+        "peekOfCode": "class UserRegistrationInput(BaseModel):\n    \"\"\"用户注册输入\"\"\"\n    username: str = Field(min_length=3, max_length=20, description=\"用户名\")\n    email: str = Field(description=\"邮箱地址\")\n    age: int = Field(ge=18, le=120, description=\"年龄\")\n    password: str = Field(min_length=8, description=\"密码\")\n    @validator('email')\n    def validate_email(cls, v):\n        \"\"\"验证邮箱格式\"\"\"\n        if '@' not in v or '.' not in v.split('@')[-1]:",
+        "detail": "test-workspace.lessons.lesson_03_parameters",
+        "documentation": {}
+    },
+    {
+        "label": "OrderStatus",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_03_parameters",
+        "description": "test-workspace.lessons.lesson_03_parameters",
+        "peekOfCode": "class OrderStatus(str, Enum):\n    \"\"\"订单状态\"\"\"\n    PENDING = \"pending\"\n    PROCESSING = \"processing\"\n    SHIPPED = \"shipped\"\n    DELIVERED = \"delivered\"\n    CANCELLED = \"cancelled\"\nclass OrderQueryInput(BaseModel):\n    \"\"\"订单查询输入\"\"\"\n    order_id: str = Field(description=\"订单ID\")",
+        "detail": "test-workspace.lessons.lesson_03_parameters",
+        "documentation": {}
+    },
+    {
+        "label": "OrderQueryInput",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_03_parameters",
+        "description": "test-workspace.lessons.lesson_03_parameters",
+        "peekOfCode": "class OrderQueryInput(BaseModel):\n    \"\"\"订单查询输入\"\"\"\n    order_id: str = Field(description=\"订单ID\")\n    status_filter: Optional[OrderStatus] = Field(default=None, description=\"状态筛选\")\n    date_from: Optional[date] = Field(default=None, description=\"起始日期\")\n    date_to: Optional[date] = Field(default=None, description=\"结束日期\")\n@tool(args_schema=OrderQueryInput)\ndef query_order(params: OrderQueryInput) -> str:\n    \"\"\"查询订单\"\"\"\n    orders = [",
+        "detail": "test-workspace.lessons.lesson_03_parameters",
+        "documentation": {}
+    },
+    {
+        "label": "calculate_with_validation",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_03_parameters",
+        "description": "test-workspace.lessons.lesson_03_parameters",
+        "peekOfCode": "def calculate_with_validation(params: SimpleCalcInput) -> str:\n    \"\"\"带参数验证的计算工具\"\"\"\n    operations = {\n        \"add\": lambda x, y: x + y,\n        \"subtract\": lambda x, y: x - y,\n        \"multiply\": lambda x, y: x * y,\n        \"divide\": lambda x, y: x / y if y != 0 else None\n    }\n    result = operations[params.operation](params.a, params.b)\n    if result is None:",
+        "detail": "test-workspace.lessons.lesson_03_parameters",
+        "documentation": {}
+    },
+    {
+        "label": "search_movies",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_03_parameters",
+        "description": "test-workspace.lessons.lesson_03_parameters",
+        "peekOfCode": "def search_movies(params: MovieSearchInput) -> str:\n    \"\"\"搜索电影\"\"\"\n    # 模拟电影数据库\n    movies = [\n        {\"title\": \"肖申克的救赎\", \"genre\": \"剧情\", \"year\": 1994, \"rating\": 9.7},\n        {\"title\": \"霸王别姬\", \"genre\": \"剧情\", \"year\": 1993, \"rating\": 9.6},\n        {\"title\": \"阿甘正传\", \"genre\": \"剧情\", \"year\": 1994, \"rating\": 9.5},\n        {\"title\": \"盗梦空间\", \"genre\": \"科幻\", \"year\": 2010, \"rating\": 9.3},\n        {\"title\": \"星际穿越\", \"genre\": \"科幻\", \"year\": 2014, \"rating\": 9.4},\n        {\"title\": \"千与千寻\", \"genre\": \"动画\", \"year\": 2001, \"rating\": 9.4},",
+        "detail": "test-workspace.lessons.lesson_03_parameters",
+        "documentation": {}
+    },
+    {
+        "label": "search_flights",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_03_parameters",
+        "description": "test-workspace.lessons.lesson_03_parameters",
+        "peekOfCode": "def search_flights(params: FlightSearchInput) -> str:\n    \"\"\"搜索航班\"\"\"\n    # 模拟航班数据\n    flights = [\n        {\n            \"airline\": \"中国国航\",\n            \"flight_number\": \"CA1234\",\n            \"departure\": \"08:00\",\n            \"arrival\": \"10:30\",\n            \"duration\": \"2h30m\",",
+        "detail": "test-workspace.lessons.lesson_03_parameters",
+        "documentation": {}
+    },
+    {
+        "label": "register_user",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_03_parameters",
+        "description": "test-workspace.lessons.lesson_03_parameters",
+        "peekOfCode": "def register_user(params: UserRegistrationInput) -> str:\n    \"\"\"用户注册\"\"\"\n    return f\"✅ 注册成功！\\n\\n用户名: {params.username}\\n邮箱: {params.email}\\n年龄: {params.age}\"\n# ========== 枚举类型参数 ==========\nclass OrderStatus(str, Enum):\n    \"\"\"订单状态\"\"\"\n    PENDING = \"pending\"\n    PROCESSING = \"processing\"\n    SHIPPED = \"shipped\"\n    DELIVERED = \"delivered\"",
+        "detail": "test-workspace.lessons.lesson_03_parameters",
+        "documentation": {}
+    },
+    {
+        "label": "query_order",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_03_parameters",
+        "description": "test-workspace.lessons.lesson_03_parameters",
+        "peekOfCode": "def query_order(params: OrderQueryInput) -> str:\n    \"\"\"查询订单\"\"\"\n    orders = [\n        {\n            \"order_id\": \"ORD-001\",\n            \"status\": \"delivered\",\n            \"date\": \"2024-01-15\",\n            \"amount\": 299.99\n        },\n        {",
+        "detail": "test-workspace.lessons.lesson_03_parameters",
+        "documentation": {}
+    },
+    {
+        "label": "example_1_basic_validation",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_03_parameters",
+        "description": "test-workspace.lessons.lesson_03_parameters",
+        "peekOfCode": "def example_1_basic_validation():\n    \"\"\"示例 1: 基础参数验证\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 1: 基础参数验证\")\n    print(\"=\"*60)\n    input_data = SimpleCalcInput(a=10, b=5, operation=\"add\")\n    result = calculate_with_validation.invoke({\"params\": input_data})\n    print(result)\ndef example_2_optional_params():\n    \"\"\"示例 2: 可选参数使用\"\"\"",
+        "detail": "test-workspace.lessons.lesson_03_parameters",
+        "documentation": {}
+    },
+    {
+        "label": "example_2_optional_params",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_03_parameters",
+        "description": "test-workspace.lessons.lesson_03_parameters",
+        "peekOfCode": "def example_2_optional_params():\n    \"\"\"示例 2: 可选参数使用\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 2: 可选参数使用\")\n    print(\"=\"*60)\n    # 只使用必需参数\n    print(\"\\n使用默认参数（最低评分 7.0，限制 10 个结果）:\")\n    input_data = MovieSearchInput(genre=\"科幻\")\n    result = search_movies.invoke({\"params\": input_data})\n    print(result)",
+        "detail": "test-workspace.lessons.lesson_03_parameters",
+        "documentation": {}
+    },
+    {
+        "label": "example_3_complex_structure",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_03_parameters",
+        "description": "test-workspace.lessons.lesson_03_parameters",
+        "peekOfCode": "def example_3_complex_structure():\n    \"\"\"示例 3: 复杂参数结构\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 3: 复杂参数结构\")\n    print(\"=\"*60)\n    preferences = FlightPreferences(class_type=\"economy\", direct_flight=True)\n    input_data = FlightSearchInput(\n        origin=\"北京\",\n        destination=\"上海\",\n        departure_date=date(2024, 4, 1),",
+        "detail": "test-workspace.lessons.lesson_03_parameters",
+        "documentation": {}
+    },
+    {
+        "label": "example_4_custom_validation",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_03_parameters",
+        "description": "test-workspace.lessons.lesson_03_parameters",
+        "peekOfCode": "def example_4_custom_validation():\n    \"\"\"示例 4: 自定义验证器\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 4: 自定义验证器\")\n    print(\"=\"*60)\n    # 正确的数据\n    print(\"\\n正确的注册信息:\")\n    input_data = UserRegistrationInput(\n        username=\"user123\",\n        email=\"test@example.com\",",
+        "detail": "test-workspace.lessons.lesson_03_parameters",
+        "documentation": {}
+    },
+    {
+        "label": "example_5_enum_type",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_03_parameters",
+        "description": "test-workspace.lessons.lesson_03_parameters",
+        "peekOfCode": "def example_5_enum_type():\n    \"\"\"示例 5: 枚举类型\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 5: 枚举类型\")\n    print(\"=\"*60)\n    input_data = OrderQueryInput(order_id=\"ORD-001\")\n    result = query_order.invoke({\"params\": input_data})\n    print(result)\n# ========== 主函数 ==========\ndef main():",
+        "detail": "test-workspace.lessons.lesson_03_parameters",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_03_parameters",
+        "description": "test-workspace.lessons.lesson_03_parameters",
+        "peekOfCode": "def main():\n    \"\"\"运行所有示例\"\"\"\n    print(\"\\n\" + \"🎓\".center(60, \"=\"))\n    print(\"Lesson 3: Skill 的参数系统\".center(60))\n    print(\"\".center(60, \"=\"))\n    # 运行示例\n    example_1_basic_validation()\n    example_2_optional_params()\n    example_3_complex_structure()\n    example_4_custom_validation()",
+        "detail": "test-workspace.lessons.lesson_03_parameters",
+        "documentation": {}
+    },
+    {
+        "label": "StockInfo",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_04_output",
+        "description": "test-workspace.lessons.lesson_04_output",
+        "peekOfCode": "class StockInfo(BaseModel):\n    \"\"\"股票信息\"\"\"\n    symbol: str = Field(description=\"股票代码\")\n    name: str = Field(description=\"公司名称\")\n    price: float = Field(description=\"当前价格\")\n    change: float = Field(description=\"涨跌额\")\n    change_percent: float = Field(description=\"涨跌幅\")\n    volume: int = Field(description=\"成交量\")\n    market_cap: float = Field(description=\"市值\")\nclass StockRecommendation(BaseModel):",
+        "detail": "test-workspace.lessons.lesson_04_output",
+        "documentation": {}
+    },
+    {
+        "label": "StockRecommendation",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_04_output",
+        "description": "test-workspace.lessons.lesson_04_output",
+        "peekOfCode": "class StockRecommendation(BaseModel):\n    \"\"\"股票推荐结果\"\"\"\n    stock: StockInfo = Field(description=\"股票信息\")\n    recommendation: str = Field(description=\"推荐：买入/持有/卖出\")\n    reason: str = Field(description=\"推荐理由\")\n    target_price: float = Field(description=\"目标价格\")\n    risk_level: str = Field(description=\"风险等级\")\n# ========== 结构化输出 Skill ==========\n@tool\ndef analyze_stock(symbol: str) -> StockRecommendation:",
+        "detail": "test-workspace.lessons.lesson_04_output",
+        "documentation": {}
+    },
+    {
+        "label": "OutputFormatter",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_04_output",
+        "description": "test-workspace.lessons.lesson_04_output",
+        "peekOfCode": "class OutputFormatter:\n    \"\"\"输出格式化器\"\"\"\n    @staticmethod\n    def to_markdown(recommendation: StockRecommendation) -> str:\n        \"\"\"转换为 Markdown 格式\"\"\"\n        stock = recommendation.stock\n        md = f\"\"\"\n# {stock.name} ({stock.symbol}) 分析报告\n## 基本信息\n- **当前价格**: ¥{stock.price:.2f}",
+        "detail": "test-workspace.lessons.lesson_04_output",
+        "documentation": {}
+    },
+    {
+        "label": "ErrorResponse",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_04_output",
+        "description": "test-workspace.lessons.lesson_04_output",
+        "peekOfCode": "class ErrorResponse(BaseModel):\n    \"\"\"标准错误响应\"\"\"\n    success: bool = Field(default=False)\n    error_code: str = Field(description=\"错误代码\")\n    error_message: str = Field(description=\"错误信息\")\n    details: Optional[str] = Field(default=None, description=\"详细说明\")\n    timestamp: str = Field(default_factory=lambda: datetime.now().isoformat())\n@tool\ndef safe_divide(a: float, b: float) -> str:\n    \"\"\"",
+        "detail": "test-workspace.lessons.lesson_04_output",
+        "documentation": {}
+    },
+    {
+        "label": "analyze_stock",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_04_output",
+        "description": "test-workspace.lessons.lesson_04_output",
+        "peekOfCode": "def analyze_stock(symbol: str) -> StockRecommendation:\n    \"\"\"\n    分析股票并返回结构化推荐\n    Args:\n        symbol: 股票代码\n    Returns:\n        股票推荐结果\n    \"\"\"\n    # 模拟股票数据\n    stock_data = {",
+        "detail": "test-workspace.lessons.lesson_04_output",
+        "documentation": {}
+    },
+    {
+        "label": "generate_article_stream",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_04_output",
+        "description": "test-workspace.lessons.lesson_04_output",
+        "peekOfCode": "def generate_article_stream(topic: str):\n    \"\"\"\n    流式生成文章\n    Args:\n        topic: 文章主题\n    Yields:\n        文章片段\n    \"\"\"\n    article_parts = [\n        f\"# 关于{topic}的分析\\n\\n\",",
+        "detail": "test-workspace.lessons.lesson_04_output",
+        "documentation": {}
+    },
+    {
+        "label": "safe_divide",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_04_output",
+        "description": "test-workspace.lessons.lesson_04_output",
+        "peekOfCode": "def safe_divide(a: float, b: float) -> str:\n    \"\"\"\n    安全的除法运算，带错误处理\n    Args:\n        a: 被除数\n        b: 除数\n    Returns:\n        结果或错误信息\n    \"\"\"\n    try:",
+        "detail": "test-workspace.lessons.lesson_04_output",
+        "documentation": {}
+    },
+    {
+        "label": "example_1_structured_output",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_04_output",
+        "description": "test-workspace.lessons.lesson_04_output",
+        "peekOfCode": "def example_1_structured_output():\n    \"\"\"示例 1: 结构化输出\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 1: 结构化输出\")\n    print(\"=\"*60)\n    result = analyze_stock.invoke({\"symbol\": \"AAPL\"})\n    print(\"\\n原始数据:\")\n    print(result.json(indent=2, ensure_ascii=False))\ndef example_2_output_formats():\n    \"\"\"示例 2: 多种输出格式\"\"\"",
+        "detail": "test-workspace.lessons.lesson_04_output",
+        "documentation": {}
+    },
+    {
+        "label": "example_2_output_formats",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_04_output",
+        "description": "test-workspace.lessons.lesson_04_output",
+        "peekOfCode": "def example_2_output_formats():\n    \"\"\"示例 2: 多种输出格式\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 2: 多种输出格式\")\n    print(\"=\"*60)\n    result = analyze_stock.invoke({\"symbol\": \"TSLA\"})\n    formatter = OutputFormatter()\n    print(\"\\nMarkdown 格式:\")\n    print(formatter.to_markdown(result))\n    print(\"\\n\" + \"=\"*60)",
+        "detail": "test-workspace.lessons.lesson_04_output",
+        "documentation": {}
+    },
+    {
+        "label": "example_3_stream_output",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_04_output",
+        "description": "test-workspace.lessons.lesson_04_output",
+        "peekOfCode": "def example_3_stream_output():\n    \"\"\"示例 3: 流式输出\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 3: 流式输出\")\n    print(\"=\"*60)\n    print(\"\\n开始流式生成文章...\\n\")\n    topic = \"人工智能\"\n    for chunk in generate_article_stream.invoke({\"topic\": topic}):\n        print(chunk, end='', flush=True)\n    print(\"\\n\\n流式生成完成！\")",
+        "detail": "test-workspace.lessons.lesson_04_output",
+        "documentation": {}
+    },
+    {
+        "label": "example_4_error_handling",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_04_output",
+        "description": "test-workspace.lessons.lesson_04_output",
+        "peekOfCode": "def example_4_error_handling():\n    \"\"\"示例 4: 错误处理\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 4: 错误处理\")\n    print(\"=\"*60)\n    # 正常情况\n    print(\"\\n正常计算:\")\n    result1 = safe_divide.invoke({\"a\": 10, \"b\": 2})\n    print(result1)\n    # 错误情况",
+        "detail": "test-workspace.lessons.lesson_04_output",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_04_output",
+        "description": "test-workspace.lessons.lesson_04_output",
+        "peekOfCode": "def main():\n    \"\"\"运行所有示例\"\"\"\n    print(\"\\n\" + \"🎓\".center(60, \"=\"))\n    print(\"Lesson 4: Skill 的输出处理\".center(60))\n    print(\"\".center(60, \"=\"))\n    # 运行示例\n    example_1_structured_output()\n    example_2_output_formats()\n    example_3_stream_output()\n    example_4_error_handling()",
+        "detail": "test-workspace.lessons.lesson_04_output",
+        "documentation": {}
+    },
+    {
+        "label": "TravelPlanner",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_05_composition",
+        "description": "test-workspace.lessons.lesson_05_composition",
+        "peekOfCode": "class TravelPlanner:\n    \"\"\"旅行规划器 - Skill 组合示例\"\"\"\n    def __init__(self):\n        self.flights_tool = search_flights\n        self.hotels_tool = search_hotels\n        self.attractions_tool = search_attractions\n        self.calculate_tool = calculate_total\n    def plan_trip_sequential(self, params: Dict) -> Dict:\n        \"\"\"顺序执行 - 串行方式\"\"\"\n        print(\"\\n🔄 顺序执行模式\")",
+        "detail": "test-workspace.lessons.lesson_05_composition",
+        "documentation": {}
+    },
+    {
+        "label": "DataFlowProcessor",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_05_composition",
+        "description": "test-workspace.lessons.lesson_05_composition",
+        "peekOfCode": "class DataFlowProcessor:\n    \"\"\"数据流转处理器\"\"\"\n    def __init__(self):\n        self.chain = None\n    def build_pipeline(self):\n        \"\"\"构建数据处理管道\"\"\"\n        # 步骤 1: 数据提取\n        def extract_data(input_data):\n            return {\n                \"raw_data\": input_data,",
+        "detail": "test-workspace.lessons.lesson_05_composition",
+        "documentation": {}
+    },
+    {
+        "label": "ConditionalPlanner",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_05_composition",
+        "description": "test-workspace.lessons.lesson_05_composition",
+        "peekOfCode": "class ConditionalPlanner:\n    \"\"\"条件分支规划器\"\"\"\n    @tool\n    def check_budget(self, budget: float, estimated_cost: float) -> str:\n        \"\"\"检查预算\"\"\"\n        if budget >= estimated_cost:\n            return \"affordable\"\n        elif budget >= estimated_cost * 0.8:\n            return \"tight\"\n        else:",
+        "detail": "test-workspace.lessons.lesson_05_composition",
+        "documentation": {}
+    },
+    {
+        "label": "DependencyManager",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_05_composition",
+        "description": "test-workspace.lessons.lesson_05_composition",
+        "peekOfCode": "class DependencyManager:\n    \"\"\"依赖关系管理器\"\"\"\n    def __init__(self):\n        self.skill_dependencies = {}\n        self.skill_results = {}\n    def register_skill(self, name: str, skill, dependencies: List[str] = None):\n        \"\"\"注册 Skill 及其依赖\"\"\"\n        self.skill_dependencies[name] = {\n            \"skill\": skill,\n            \"dependencies\": dependencies or []",
+        "detail": "test-workspace.lessons.lesson_05_composition",
+        "documentation": {}
+    },
+    {
+        "label": "search_flights",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_05_composition",
+        "description": "test-workspace.lessons.lesson_05_composition",
+        "peekOfCode": "def search_flights(origin: str, destination: str, date: str) -> List[Dict]:\n    \"\"\"搜索航班\"\"\"\n    return [\n        {\"flight\": \"CA1234\", \"price\": 1200, \"duration\": \"2h30m\"},\n        {\"flight\": \"MU5678\", \"price\": 980, \"duration\": \"3h15m\"},\n        {\"flight\": \"CZ9012\", \"price\": 1350, \"duration\": \"2h45m\"}\n    ]\n@tool\ndef search_hotels(city: str, checkin: str, checkout: str) -> List[Dict]:\n    \"\"\"搜索酒店\"\"\"",
+        "detail": "test-workspace.lessons.lesson_05_composition",
+        "documentation": {}
+    },
+    {
+        "label": "search_hotels",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_05_composition",
+        "description": "test-workspace.lessons.lesson_05_composition",
+        "peekOfCode": "def search_hotels(city: str, checkin: str, checkout: str) -> List[Dict]:\n    \"\"\"搜索酒店\"\"\"\n    return [\n        {\"name\": \"北京酒店\", \"price\": 500, \"rating\": 4.5},\n        {\"name\": \"上海宾馆\", \"price\": 450, \"rating\": 4.0},\n        {\"name\": \"杭州旅社\", \"price\": 380, \"rating\": 3.8}\n    ]\n@tool\ndef search_attractions(city: str) -> List[Dict]:\n    \"\"\"搜索景点\"\"\"",
+        "detail": "test-workspace.lessons.lesson_05_composition",
+        "documentation": {}
+    },
+    {
+        "label": "search_attractions",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_05_composition",
+        "description": "test-workspace.lessons.lesson_05_composition",
+        "peekOfCode": "def search_attractions(city: str) -> List[Dict]:\n    \"\"\"搜索景点\"\"\"\n    return [\n        {\"name\": \"长城\", \"price\": 50, \"rating\": 5.0},\n        {\"name\": \"故宫\", \"price\": 60, \"rating\": 4.9},\n        {\"name\": \"天坛\", \"price\": 35, \"rating\": 4.6}\n    ]\n@tool\ndef calculate_total(flight_price: float, hotel_price: float, days: int) -> float:\n    \"\"\"计算总费用\"\"\"",
+        "detail": "test-workspace.lessons.lesson_05_composition",
+        "documentation": {}
+    },
+    {
+        "label": "calculate_total",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_05_composition",
+        "description": "test-workspace.lessons.lesson_05_composition",
+        "peekOfCode": "def calculate_total(flight_price: float, hotel_price: float, days: int) -> float:\n    \"\"\"计算总费用\"\"\"\n    return flight_price + (hotel_price * days)\n# ========== Skill 链式调用 ==========\nclass TravelPlanner:\n    \"\"\"旅行规划器 - Skill 组合示例\"\"\"\n    def __init__(self):\n        self.flights_tool = search_flights\n        self.hotels_tool = search_hotels\n        self.attractions_tool = search_attractions",
+        "detail": "test-workspace.lessons.lesson_05_composition",
+        "documentation": {}
+    },
+    {
+        "label": "example_1_sequential_execution",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_05_composition",
+        "description": "test-workspace.lessons.lesson_05_composition",
+        "peekOfCode": "def example_1_sequential_execution():\n    \"\"\"示例 1: 顺序执行\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 1: Skill 顺序执行\")\n    print(\"=\"*60)\n    planner = TravelPlanner()\n    params = {\n        \"origin\": \"北京\",\n        \"destination\": \"上海\",\n        \"date\": \"2024-04-01\",",
+        "detail": "test-workspace.lessons.lesson_05_composition",
+        "documentation": {}
+    },
+    {
+        "label": "example_2_parallel_execution",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_05_composition",
+        "description": "test-workspace.lessons.lesson_05_composition",
+        "peekOfCode": "def example_2_parallel_execution():\n    \"\"\"示例 2: 并行执行\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 2: Skill 并行执行\")\n    print(\"=\"*60)\n    planner = TravelPlanner()\n    params = {\n        \"origin\": \"北京\",\n        \"destination\": \"上海\",\n        \"date\": \"2024-04-01\",",
+        "detail": "test-workspace.lessons.lesson_05_composition",
+        "documentation": {}
+    },
+    {
+        "label": "example_3_data_flow",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_05_composition",
+        "description": "test-workspace.lessons.lesson_05_composition",
+        "peekOfCode": "def example_3_data_flow():\n    \"\"\"示例 3: 数据流转\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 3: 数据流转管道\")\n    print(\"=\"*60)\n    processor = DataFlowProcessor()\n    processor.build_pipeline()\n    input_text = \"Hello World\"\n    result = processor.process(input_text)\n    print(f\"\\n输入: {result['input']}\")",
+        "detail": "test-workspace.lessons.lesson_05_composition",
+        "documentation": {}
+    },
+    {
+        "label": "example_4_conditional",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_05_composition",
+        "description": "test-workspace.lessons.lesson_05_composition",
+        "peekOfCode": "def example_4_conditional():\n    \"\"\"示例 4: 条件分支\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 4: 条件分支\")\n    print(\"=\"*60)\n    planner = ConditionalPlanner()\n    # 充足预算\n    print(\"\\n情况 1: 充足预算 (¥3000)\")\n    params1 = {\n        \"origin\": \"北京\",",
+        "detail": "test-workspace.lessons.lesson_05_composition",
+        "documentation": {}
+    },
+    {
+        "label": "example_5_dependencies",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_05_composition",
+        "description": "test-workspace.lessons.lesson_05_composition",
+        "peekOfCode": "def example_5_dependencies():\n    \"\"\"示例 5: 依赖管理\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 5: Skill 依赖管理\")\n    print(\"=\"*60)\n    manager = DependencyManager()\n    # 注册 Skills 及其依赖\n    manager.register_skill(\"search_flights\", search_flights, [])\n    manager.register_skill(\"search_hotels\", search_hotels, [])\n    manager.register_skill(\"calculate_total\", calculate_total, [\"search_flights\", \"search_hotels\"])",
+        "detail": "test-workspace.lessons.lesson_05_composition",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_05_composition",
+        "description": "test-workspace.lessons.lesson_05_composition",
+        "peekOfCode": "def main():\n    \"\"\"运行所有示例\"\"\"\n    print(\"\\n\" + \"🎓\".center(60, \"=\"))\n    print(\"Lesson 5: Skill 组合与链式调用\".center(60))\n    print(\"\".center(60, \"=\"))\n    # 运行示例\n    example_1_sequential_execution()\n    example_2_parallel_execution()\n    example_3_data_flow()\n    example_4_conditional()",
+        "detail": "test-workspace.lessons.lesson_05_composition",
+        "documentation": {}
+    },
+    {
+        "label": "ConversationState",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_06_context",
+        "description": "test-workspace.lessons.lesson_06_context",
+        "peekOfCode": "class ConversationState:\n    \"\"\"对话状态\"\"\"\n    user_id: str\n    session_id: str\n    messages: List[Dict[str, Any]] = field(default_factory=list)\n    context: Dict[str, Any] = field(default_factory=dict)\n    metadata: Dict[str, Any] = field(default_factory=dict)\n    created_at: datetime = field(default_factory=datetime.now)\n    updated_at: datetime = field(default_factory=datetime.now)\n@dataclass",
+        "detail": "test-workspace.lessons.lesson_06_context",
+        "documentation": {}
+    },
+    {
+        "label": "TravelPlanState",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_06_context",
+        "description": "test-workspace.lessons.lesson_06_context",
+        "peekOfCode": "class TravelPlanState:\n    \"\"\"旅行计划状态\"\"\"\n    user_id: str\n    destination: Optional[str] = None\n    budget: Optional[float] = None\n    dates: Optional[Dict[str, str]] = None\n    preferences: Dict[str, Any] = field(default_factory=dict)\n    selected_flight: Optional[Dict] = None\n    selected_hotel: Optional[Dict] = None\n    status: str = \"planning\"  # planning, confirmed, cancelled",
+        "detail": "test-workspace.lessons.lesson_06_context",
+        "documentation": {}
+    },
+    {
+        "label": "ContextManager",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_06_context",
+        "description": "test-workspace.lessons.lesson_06_context",
+        "peekOfCode": "class ContextManager:\n    \"\"\"上下文管理器\"\"\"\n    def __init__(self):\n        self.states: Dict[str, ConversationState] = {}\n        self.context_history: Dict[str, List[Dict]] = {}\n    def create_session(self, user_id: str, session_id: str) -> ConversationState:\n        \"\"\"创建新会话\"\"\"\n        state = ConversationState(\n            user_id=user_id,\n            session_id=session_id",
+        "detail": "test-workspace.lessons.lesson_06_context",
+        "documentation": {}
+    },
+    {
+        "label": "ConversationMemory",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_06_context",
+        "description": "test-workspace.lessons.lesson_06_context",
+        "peekOfCode": "class ConversationMemory:\n    \"\"\"会话记忆\"\"\"\n    def __init__(self, max_messages: int = 100):\n        self.messages: List[Dict] = []\n        self.max_messages = max_messages\n        self.summary: Optional[str] = None\n        self.summary_tokens: int = 0\n    def add_message(self, role: str, content: str):\n        \"\"\"添加消息\"\"\"\n        self.messages.append({",
+        "detail": "test-workspace.lessons.lesson_06_context",
+        "documentation": {}
+    },
+    {
+        "label": "StateMachine",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_06_context",
+        "description": "test-workspace.lessons.lesson_06_context",
+        "peekOfCode": "class StateMachine:\n    \"\"\"状态机\"\"\"\n    def __init__(self, initial_state: str = \"idle\"):\n        self.current_state = initial_state\n        self.transitions = {}\n        self.state_handlers = {}\n    def add_transition(self, from_state: str, event: str, to_state: str):\n        \"\"\"添加状态转换\"\"\"\n        if from_state not in self.transitions:\n            self.transitions[from_state] = {}",
+        "detail": "test-workspace.lessons.lesson_06_context",
+        "documentation": {}
+    },
+    {
+        "label": "TravelPlannerStateMachine",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_06_context",
+        "description": "test-workspace.lessons.lesson_06_context",
+        "peekOfCode": "class TravelPlannerStateMachine(StateMachine):\n    \"\"\"旅行规划状态机\"\"\"\n    def __init__(self):\n        super().__init__(\"idle\")\n        self.setup_transitions()\n        self.setup_handlers()\n        self.plan_data = {}\n    def setup_transitions(self):\n        \"\"\"设置转换规则\"\"\"\n        self.add_transition(\"idle\", \"start\", \"collecting_destination\")",
+        "detail": "test-workspace.lessons.lesson_06_context",
+        "documentation": {}
+    },
+    {
+        "label": "MultiTurnDialogManager",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_06_context",
+        "description": "test-workspace.lessons.lesson_06_context",
+        "peekOfCode": "class MultiTurnDialogManager:\n    \"\"\"多轮对话管理器\"\"\"\n    def __init__(self):\n        self.context_manager = ContextManager()\n        self.conversation_memory = ConversationMemory()\n        self.state_machine = TravelPlannerStateMachine()\n    def process_message(self, user_id: str, session_id: str, message: str) -> str:\n        \"\"\"处理用户消息\"\"\"\n        # 创建会话（如果不存在）\n        if not self.context_manager.get_state(user_id, session_id):",
+        "detail": "test-workspace.lessons.lesson_06_context",
+        "documentation": {}
+    },
+    {
+        "label": "example_1_context_manager",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_06_context",
+        "description": "test-workspace.lessons.lesson_06_context",
+        "peekOfCode": "def example_1_context_manager():\n    \"\"\"示例 1: 上下文管理\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 1: 上下文管理\")\n    print(\"=\"*60)\n    manager = ContextManager()\n    # 创建会话\n    state = manager.create_session(\"user123\", \"session001\")\n    print(f\"\\n创建会话: {state.session_id}\")\n    # 更新上下文",
+        "detail": "test-workspace.lessons.lesson_06_context",
+        "documentation": {}
+    },
+    {
+        "label": "example_2_conversation_memory",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_06_context",
+        "description": "test-workspace.lessons.lesson_06_context",
+        "peekOfCode": "def example_2_conversation_memory():\n    \"\"\"示例 2: 会话记忆\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 2: 会话记忆\")\n    print(\"=\"*60)\n    memory = ConversationMemory()\n    # 添加消息\n    messages = [\n        (\"user\", \"你好\"),\n        (\"assistant\", \"您好！有什么可以帮助您的？\"),",
+        "detail": "test-workspace.lessons.lesson_06_context",
+        "documentation": {}
+    },
+    {
+        "label": "example_3_state_machine",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_06_context",
+        "description": "test-workspace.lessons.lesson_06_context",
+        "peekOfCode": "def example_3_state_machine():\n    \"\"\"示例 3: 状态机\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 3: 状态机旅行规划\")\n    print(\"=\"*60)\n    planner = TravelPlannerStateMachine()\n    print(f\"\\n初始状态: {planner.get_state()}\")\n    # 触发一系列事件\n    planner.trigger(\"start\")\n    planner.trigger(\"set_destination\", \"上海\")",
+        "detail": "test-workspace.lessons.lesson_06_context",
+        "documentation": {}
+    },
+    {
+        "label": "example_4_multi_turn_dialog",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_06_context",
+        "description": "test-workspace.lessons.lesson_06_context",
+        "peekOfCode": "def example_4_multi_turn_dialog():\n    \"\"\"示例 4: 多轮对话\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 4: 多轮对话管理\")\n    print(\"=\"*60)\n    manager = MultiTurnDialogManager()\n    # 模拟对话\n    dialog = [\n        \"我计划一次旅行\",\n        \"想去杭州\",",
+        "detail": "test-workspace.lessons.lesson_06_context",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_06_context",
+        "description": "test-workspace.lessons.lesson_06_context",
+        "peekOfCode": "def main():\n    \"\"\"运行所有示例\"\"\"\n    print(\"\\n\" + \"🎓\".center(60, \"=\"))\n    print(\"Lesson 6: Skill 的上下文与状态管理\".center(60))\n    print(\"\".center(60, \"=\"))\n    # 运行示例\n    example_1_context_manager()\n    example_2_conversation_memory()\n    example_3_state_machine()\n    example_4_multi_turn_dialog()",
+        "detail": "test-workspace.lessons.lesson_06_context",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncConcurrentExecutor",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_07_async",
+        "description": "test-workspace.lessons.lesson_07_async",
+        "peekOfCode": "class AsyncConcurrentExecutor:\n    \"\"\"异步并发执行器\"\"\"\n    def __init__(self, max_concurrent: int = 5):\n        self.semaphore = asyncio.Semaphore(max_concurrent)\n    async def execute_with_limit(self, coro):\n        \"\"\"带并发限制执行协程\"\"\"\n        async with self.semaphore:\n            return await coro\n    async def execute_all(self, tasks: List) -> List:\n        \"\"\"执行所有任务\"\"\"",
+        "detail": "test-workspace.lessons.lesson_07_async",
+        "documentation": {}
+    },
+    {
+        "label": "TimeoutController",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_07_async",
+        "description": "test-workspace.lessons.lesson_07_async",
+        "peekOfCode": "class TimeoutController:\n    \"\"\"超时控制器\"\"\"\n    @staticmethod\n    async def execute_with_timeout(coro, timeout: float):\n        \"\"\"\n        带超时执行的协程\n        Args:\n            coro: 协程对象\n            timeout: 超时时间（秒）\n        Returns:",
+        "detail": "test-workspace.lessons.lesson_07_async",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncDataAggregator",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_07_async",
+        "description": "test-workspace.lessons.lesson_07_async",
+        "peekOfCode": "class AsyncDataAggregator:\n    \"\"\"异步数据聚合器\"\"\"\n    async def collect_travel_info(self, city: str) -> Dict:\n        \"\"\"\n        收集旅行相关信息（并发执行）\n        Args:\n            city: 城市名称\n        Returns:\n            汇总信息\n        \"\"\"",
+        "detail": "test-workspace.lessons.lesson_07_async",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncTaskQueue",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_07_async",
+        "description": "test-workspace.lessons.lesson_07_async",
+        "peekOfCode": "class AsyncTaskQueue:\n    \"\"\"异步任务队列\"\"\"\n    def __init__(self):\n        self.queue = asyncio.Queue()\n        self.results = {}\n        self.running = False\n    async def add_task(self, task_id: str, coro):\n        \"\"\"添加任务到队列\"\"\"\n        await self.queue.put((task_id, coro))\n    async def worker(self):",
+        "detail": "test-workspace.lessons.lesson_07_async",
+        "documentation": {}
+    },
+    {
+        "label": "WeatherAPISkill",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_08_integration",
+        "description": "test-workspace.lessons.lesson_08_integration",
+        "peekOfCode": "class WeatherAPISkill:\n    \"\"\"天气 API 集成\"\"\"\n    def __init__(self, api_key: str = None):\n        self.api_key = api_key or os.getenv(\"WEATHER_API_KEY\")\n        self.mock_data = {\n            \"北京\": {\"temp\": 18, \"condition\": \"多云\", \"humidity\": 65},\n            \"上海\": {\"temp\": 22, \"condition\": \"晴\", \"humidity\": 70},\n            \"广州\": {\"temp\": 28, \"condition\": \"雷阵雨\", \"humidity\": 85},\n            \"深圳\": {\"temp\": 26, \"condition\": \"多云\", \"humidity\": 80},\n            \"杭州\": {\"temp\": 20, \"condition\": \"小雨\", \"humidity\": 75}",
+        "detail": "test-workspace.lessons.lesson_08_integration",
+        "documentation": {}
+    },
+    {
+        "label": "FinanceAPISkill",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_08_integration",
+        "description": "test-workspace.lessons.lesson_08_integration",
+        "peekOfCode": "class FinanceAPISkill:\n    \"\"\"金融 API 集成\"\"\"\n    @tool\n    def get_stock_price(self, symbol: str) -> Dict:\n        \"\"\"\n        获取股票实时价格\n        Args:\n            symbol: 股票代码\n        Returns:\n            股票信息字典",
+        "detail": "test-workspace.lessons.lesson_08_integration",
+        "documentation": {}
+    },
+    {
+        "label": "DatabaseSkill",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_08_integration",
+        "description": "test-workspace.lessons.lesson_08_integration",
+        "peekOfCode": "class DatabaseSkill:\n    \"\"\"数据库操作 Skill（使用内存字典模拟）\"\"\"\n    def __init__(self):\n        self.users = {}\n        self.products = {}\n        self.orders = {}\n    @tool\n    def create_user(self, name: str, email: str, age: int) -> str:\n        \"\"\"\n        创建用户",
+        "detail": "test-workspace.lessons.lesson_08_integration",
+        "documentation": {}
+    },
+    {
+        "label": "FileSystemSkill",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_08_integration",
+        "description": "test-workspace.lessons.lesson_08_integration",
+        "peekOfCode": "class FileSystemSkill:\n    \"\"\"文件系统操作 Skill\"\"\"\n    def __init__(self, base_dir: str = \"./data\"):\n        self.base_dir = base_dir\n        os.makedirs(base_dir, exist_ok=True)\n    @tool\n    def write_file(self, filename: str, content: str) -> str:\n        \"\"\"\n        写入文件\n        Args:",
+        "detail": "test-workspace.lessons.lesson_08_integration",
+        "documentation": {}
+    },
+    {
+        "label": "CacheSkill",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_08_integration",
+        "description": "test-workspace.lessons.lesson_08_integration",
+        "peekOfCode": "class CacheSkill:\n    \"\"\"缓存操作 Skill\"\"\"\n    def __init__(self):\n        self.cache = {}\n        self.stats = {\"hits\": 0, \"misses\": 0}\n    @tool\n    def set_cache(self, key: str, value: Any, ttl: int = None) -> str:\n        \"\"\"\n        设置缓存\n        Args:",
+        "detail": "test-workspace.lessons.lesson_08_integration",
+        "documentation": {}
+    },
+    {
+        "label": "example_1_api_integration",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_08_integration",
+        "description": "test-workspace.lessons.lesson_08_integration",
+        "peekOfCode": "def example_1_api_integration():\n    \"\"\"示例 1: API 集成\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 1: 外部 API 集成\")\n    print(\"=\"*60)\n    weather = WeatherAPISkill()\n    finance = FinanceAPISkill()\n    # 天气 API\n    print(\"\\n调用天气 API:\")\n    result = weather.get_weather.invoke({\"city\": \"北京\"})",
+        "detail": "test-workspace.lessons.lesson_08_integration",
+        "documentation": {}
+    },
+    {
+        "label": "example_2_database_operations",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_08_integration",
+        "description": "test-workspace.lessons.lesson_08_integration",
+        "peekOfCode": "def example_2_database_operations():\n    \"\"\"示例 2: 数据库操作\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 2: 数据库操作\")\n    print(\"=\"*60)\n    db = DatabaseSkill()\n    # 创建用户\n    print(\"\\n创建用户:\")\n    print(db.create_user.invoke({\"name\": \"张三\", \"email\": \"zhangsan@example.com\", \"age\": 28}))\n    print(db.create_user.invoke({\"name\": \"李四\", \"email\": \"lisi@example.com\", \"age\": 32}))",
+        "detail": "test-workspace.lessons.lesson_08_integration",
+        "documentation": {}
+    },
+    {
+        "label": "example_3_file_operations",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_08_integration",
+        "description": "test-workspace.lessons.lesson_08_integration",
+        "peekOfCode": "def example_3_file_operations():\n    \"\"\"示例 3: 文件操作\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 3: 文件系统操作\")\n    print(\"=\"*60)\n    fs = FileSystemSkill(\"./data\")\n    # 写入文件\n    print(\"\\n写入文件:\")\n    print(fs.write_file.invoke({\n        \"filename\": \"test.txt\",",
+        "detail": "test-workspace.lessons.lesson_08_integration",
+        "documentation": {}
+    },
+    {
+        "label": "example_4_cache_operations",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_08_integration",
+        "description": "test-workspace.lessons.lesson_08_integration",
+        "peekOfCode": "def example_4_cache_operations():\n    \"\"\"示例 4: 缓存操作\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 4: 缓存操作\")\n    print(\"=\"*60)\n    cache = CacheSkill()\n    # 设置缓存\n    print(\"\\n设置缓存:\")\n    print(cache.set_cache.invoke({\"key\": \"user:123\", \"value\": \"张三\"}))\n    print(cache.set_cache.invoke({\"key\": \"user:456\", \"value\": \"李四\"}))",
+        "detail": "test-workspace.lessons.lesson_08_integration",
+        "documentation": {}
+    },
+    {
+        "label": "example_5_integrated_workflow",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_08_integration",
+        "description": "test-workspace.lessons.lesson_08_integration",
+        "peekOfCode": "def example_5_integrated_workflow():\n    \"\"\"示例 5: 集成工作流\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 5: 集成工作流 - 完整数据处理流程\")\n    print(\"=\"*60)\n    cache = CacheSkill()\n    db = DatabaseSkill()\n    fs = FileSystemSkill()\n    weather = WeatherAPISkill()\n    # 1. 创建用户",
+        "detail": "test-workspace.lessons.lesson_08_integration",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_08_integration",
+        "description": "test-workspace.lessons.lesson_08_integration",
+        "peekOfCode": "def main():\n    \"\"\"运行所有示例\"\"\"\n    print(\"\\n\" + \"🎓\".center(60, \"=\"))\n    print(\"Lesson 8: Skill 的工具集成\".center(60))\n    print(\"\".center(60, \"=\"))\n    # 运行示例\n    example_1_api_integration()\n    example_2_database_operations()\n    example_3_file_operations()\n    example_4_cache_operations()",
+        "detail": "test-workspace.lessons.lesson_08_integration",
+        "documentation": {}
+    },
+    {
+        "label": "ErrorType",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_09_error_handling",
+        "description": "test-workspace.lessons.lesson_09_error_handling",
+        "peekOfCode": "class ErrorType(str, Enum):\n    \"\"\"错误类型\"\"\"\n    NETWORK = \"network\"           # 网络错误\n    TIMEOUT = \"timeout\"           # 超时错误\n    VALIDATION = \"validation\"     # 验证错误\n    BUSINESS = \"business\"         # 业务错误\n    SYSTEM = \"system\"            # 系统错误\n    UNKNOWN = \"unknown\"          # 未知错误\nclass SkillError(Exception):\n    \"\"\"基础 Skill 错误\"\"\"",
+        "detail": "test-workspace.lessons.lesson_09_error_handling",
+        "documentation": {}
+    },
+    {
+        "label": "SkillError",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_09_error_handling",
+        "description": "test-workspace.lessons.lesson_09_error_handling",
+        "peekOfCode": "class SkillError(Exception):\n    \"\"\"基础 Skill 错误\"\"\"\n    def __init__(self, message: str, error_type: ErrorType = ErrorType.UNKNOWN, details: Dict = None):\n        self.message = message\n        self.error_type = error_type\n        self.details = details or {}\n        super().__init__(self.message)\n# ========== 重试策略 ==========\nclass RetryStrategy:\n    \"\"\"重试策略\"\"\"",
+        "detail": "test-workspace.lessons.lesson_09_error_handling",
+        "documentation": {}
+    },
+    {
+        "label": "RetryStrategy",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_09_error_handling",
+        "description": "test-workspace.lessons.lesson_09_error_handling",
+        "peekOfCode": "class RetryStrategy:\n    \"\"\"重试策略\"\"\"\n    def __init__(self, max_attempts: int = 3, base_delay: float = 1.0, max_delay: float = 10.0, \n                 backoff_factor: float = 2.0, retry_on_errors: List[ErrorType] = None):\n        self.max_attempts = max_attempts\n        self.base_delay = base_delay\n        self.max_delay = max_delay\n        self.backoff_factor = backoff_factor\n        self.retry_on_errors = retry_on_errors or [\n            ErrorType.NETWORK, ErrorType.TIMEOUT, ErrorType.SYSTEM",
+        "detail": "test-workspace.lessons.lesson_09_error_handling",
+        "documentation": {}
+    },
+    {
+        "label": "RetryableSkill",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_09_error_handling",
+        "description": "test-workspace.lessons.lesson_09_error_handling",
+        "peekOfCode": "class RetryableSkill:\n    \"\"\"可重试的 Skill 包装器\"\"\"\n    def __init__(self, skill, retry_strategy: RetryStrategy = None):\n        self.skill = skill\n        self.retry_strategy = retry_strategy or RetryStrategy()\n        self.retry_stats = {\"total\": 0, \"success\": 0, \"failed\": 0, \"retries\": 0}\n    def execute_with_retry(self, *args, **kwargs):\n        \"\"\"带重试执行\"\"\"\n        self.retry_stats[\"total\"] += 1\n        attempt = 0",
+        "detail": "test-workspace.lessons.lesson_09_error_handling",
+        "documentation": {}
+    },
+    {
+        "label": "FallbackStrategy",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_09_error_handling",
+        "description": "test-workspace.lessons.lesson_09_error_handling",
+        "peekOfCode": "class FallbackStrategy:\n    \"\"\"降级策略\"\"\"\n    def __init__(self):\n        self.fallback_handlers = {}\n    def register_fallback(self, error_type: ErrorType, handler: Callable):\n        \"\"\"注册降级处理器\"\"\"\n        self.fallback_handlers[error_type] = handler\n    def get_fallback_result(self, error: SkillError, *args, **kwargs) -> Any:\n        \"\"\"获取降级结果\"\"\"\n        handler = self.fallback_handlers.get(error.error_type)",
+        "detail": "test-workspace.lessons.lesson_09_error_handling",
+        "documentation": {}
+    },
+    {
+        "label": "SkillWithFallback",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_09_error_handling",
+        "description": "test-workspace.lessons.lesson_09_error_handling",
+        "peekOfCode": "class SkillWithFallback:\n    \"\"\"带降级的 Skill\"\"\"\n    def __init__(self, skill, fallback_strategy: FallbackStrategy = None):\n        self.skill = skill\n        self.fallback_strategy = fallback_strategy or FallbackStrategy()\n    def execute_with_fallback(self, *args, **kwargs):\n        \"\"\"带降级执行\"\"\"\n        try:\n            return self.skill.invoke(*args, **kwargs)\n        except SkillError as e:",
+        "detail": "test-workspace.lessons.lesson_09_error_handling",
+        "documentation": {}
+    },
+    {
+        "label": "CircuitBreakerState",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_09_error_handling",
+        "description": "test-workspace.lessons.lesson_09_error_handling",
+        "peekOfCode": "class CircuitBreakerState(str, Enum):\n    \"\"\"熔断器状态\"\"\"\n    CLOSED = \"closed\"       # 关闭（正常）\n    OPEN = \"open\"           # 开启（熔断）\n    HALF_OPEN = \"half_open\"  # 半开（尝试恢复）\nclass CircuitBreaker:\n    \"\"\"熔断器\"\"\"\n    def __init__(self, failure_threshold: int = 5, timeout: float = 60.0):\n        self.failure_threshold = failure_threshold\n        self.timeout = timeout",
+        "detail": "test-workspace.lessons.lesson_09_error_handling",
+        "documentation": {}
+    },
+    {
+        "label": "CircuitBreaker",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_09_error_handling",
+        "description": "test-workspace.lessons.lesson_09_error_handling",
+        "peekOfCode": "class CircuitBreaker:\n    \"\"\"熔断器\"\"\"\n    def __init__(self, failure_threshold: int = 5, timeout: float = 60.0):\n        self.failure_threshold = failure_threshold\n        self.timeout = timeout\n        self.state = CircuitBreakerState.CLOSED\n        self.failure_count = 0\n        self.success_count = 0\n        self.last_failure_time = None\n    def record_success(self):",
+        "detail": "test-workspace.lessons.lesson_09_error_handling",
+        "documentation": {}
+    },
+    {
+        "label": "SkillWithCircuitBreaker",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_09_error_handling",
+        "description": "test-workspace.lessons.lesson_09_error_handling",
+        "peekOfCode": "class SkillWithCircuitBreaker:\n    \"\"\"带熔断器的 Skill\"\"\"\n    def __init__(self, skill, circuit_breaker: CircuitBreaker = None):\n        self.skill = skill\n        self.circuit_breaker = circuit_breaker or CircuitBreaker()\n    def execute_with_protection(self, *args, **kwargs):\n        \"\"\"带保护执行\"\"\"\n        if not self.circuit_breaker.can_execute():\n            raise SkillError(\n                \"熔断器开启，服务暂时不可用\",",
+        "detail": "test-workspace.lessons.lesson_09_error_handling",
+        "documentation": {}
+    },
+    {
+        "label": "UnstableAPISkill",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_09_error_handling",
+        "description": "test-workspace.lessons.lesson_09_error_handling",
+        "peekOfCode": "class UnstableAPISkill:\n    \"\"\"不稳定的 API Skill（用于测试）\"\"\"\n    def __init__(self, failure_rate: float = 0.3):\n        self.failure_rate = failure_rate\n        self.call_count = 0\n    @tool\n    def call_api(self, endpoint: str) -> str:\n        \"\"\"\n        模拟不稳定的 API 调用\n        Args:",
+        "detail": "test-workspace.lessons.lesson_09_error_handling",
+        "documentation": {}
+    },
+    {
+        "label": "example_1_retry",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_09_error_handling",
+        "description": "test-workspace.lessons.lesson_09_error_handling",
+        "peekOfCode": "def example_1_retry():\n    \"\"\"示例 1: 重试机制\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 1: 重试机制\")\n    print(\"=\"*60)\n    # 创建不稳定的 API\n    api = UnstableAPISkill(failure_rate=0.6)\n    # 创建可重试的 Skill\n    retry_strategy = RetryStrategy(max_attempts=5, base_delay=0.5)\n    retryable_api = RetryableSkill(api.call_api, retry_strategy)",
+        "detail": "test-workspace.lessons.lesson_09_error_handling",
+        "documentation": {}
+    },
+    {
+        "label": "example_2_fallback",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_09_error_handling",
+        "description": "test-workspace.lessons.lesson_09_error_handling",
+        "peekOfCode": "def example_2_fallback():\n    \"\"\"示例 2: 降级机制\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 2: 降级机制\")\n    print(\"=\"*60)\n    api = UnstableAPISkill(failure_rate=0.5)\n    # 创建降级策略\n    fallback_strategy = FallbackStrategy()\n    fallback_strategy.register_fallback(\n        ErrorType.NETWORK,",
+        "detail": "test-workspace.lessons.lesson_09_error_handling",
+        "documentation": {}
+    },
+    {
+        "label": "example_3_circuit_breaker",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_09_error_handling",
+        "description": "test-workspace.lessons.lesson_09_error_handling",
+        "peekOfCode": "def example_3_circuit_breaker():\n    \"\"\"示例 3: 熔断器\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 3: 熔断器\")\n    print(\"=\"*60)\n    api = UnstableAPISkill(failure_rate=0.8)\n    # 创建带熔断器的 Skill\n    circuit_breaker = CircuitBreaker(failure_threshold=3, timeout=5.0)\n    api_with_circuit_breaker = SkillWithCircuitBreaker(api.call_api, circuit_breaker)\n    # 连续调用",
+        "detail": "test-workspace.lessons.lesson_09_error_handling",
+        "documentation": {}
+    },
+    {
+        "label": "example_4_combined",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_09_error_handling",
+        "description": "test-workspace.lessons.lesson_09_error_handling",
+        "peekOfCode": "def example_4_combined():\n    \"\"\"示例 4: 综合应用（重试+降级+熔断）\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 4: 综合应用（重试+降级+熔断）\")\n    print(\"=\"*60)\n    api = UnstableAPISkill(failure_rate=0.4)\n    # 组合所有保护机制\n    class ProtectedSkill:\n        \"\"\"完全保护的 Skill\"\"\"\n        def __init__(self, skill):",
+        "detail": "test-workspace.lessons.lesson_09_error_handling",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_09_error_handling",
+        "description": "test-workspace.lessons.lesson_09_error_handling",
+        "peekOfCode": "def main():\n    \"\"\"运行所有示例\"\"\"\n    print(\"\\n\" + \"🎓\".center(60, \"=\"))\n    print(\"Lesson 9: Skill 的错误处理与重试\".center(60))\n    print(\"\".center(60, \"=\"))\n    # 运行示例\n    example_1_retry()\n    example_2_fallback()\n    example_3_circuit_breaker()\n    example_4_combined()",
+        "detail": "test-workspace.lessons.lesson_09_error_handling",
+        "documentation": {}
+    },
+    {
+        "label": "CacheEntry",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_10_performance",
+        "description": "test-workspace.lessons.lesson_10_performance",
+        "peekOfCode": "class CacheEntry:\n    \"\"\"缓存条目\"\"\"\n    def __init__(self, value: Any, ttl: Optional[float] = None):\n        self.value = value\n        self.created_at = time.time()\n        self.ttl = ttl\n        self.hits = 0\n    def is_expired(self) -> bool:\n        \"\"\"是否过期\"\"\"\n        if self.ttl is None:",
+        "detail": "test-workspace.lessons.lesson_10_performance",
+        "documentation": {}
+    },
+    {
+        "label": "LRUCache",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_10_performance",
+        "description": "test-workspace.lessons.lesson_10_performance",
+        "peekOfCode": "class LRUCache:\n    \"\"\"LRU 缓存\"\"\"\n    def __init__(self, max_size: int = 100):\n        self.max_size = max_size\n        self.cache: Dict[str, CacheEntry] = {}\n        self.access_order: List[str] = []\n        self.lock = threading.Lock()\n        self.stats = {\"hits\": 0, \"misses\": 0, \"evictions\": 0}\n    def _update_access(self, key: str):\n        \"\"\"更新访问顺序\"\"\"",
+        "detail": "test-workspace.lessons.lesson_10_performance",
+        "documentation": {}
+    },
+    {
+        "label": "BatchProcessor",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_10_performance",
+        "description": "test-workspace.lessons.lesson_10_performance",
+        "peekOfCode": "class BatchProcessor:\n    \"\"\"批量处理器\"\"\"\n    def __init__(self, batch_size: int = 10, timeout: float = 5.0):\n        self.batch_size = batch_size\n        self.timeout = timeout\n        self.buffer = []\n        self.lock = threading.Lock()\n    def add(self, item: Any) -> Optional[List[Any]]:\n        \"\"\"添加项目到批处理缓冲区\"\"\"\n        with self.lock:",
+        "detail": "test-workspace.lessons.lesson_10_performance",
+        "documentation": {}
+    },
+    {
+        "label": "LazyLoader",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_10_performance",
+        "description": "test-workspace.lessons.lesson_10_performance",
+        "peekOfCode": "class LazyLoader:\n    \"\"\"懒加载器\"\"\"\n    def __init__(self, load_func: Callable, *args, **kwargs):\n        self.load_func = load_func\n        self.args = args\n        self.kwargs = kwargs\n        self._loaded = False\n        self._value = None\n    def load(self):\n        \"\"\"加载数据\"\"\"",
+        "detail": "test-workspace.lessons.lesson_10_performance",
+        "documentation": {}
+    },
+    {
+        "label": "ResourcePool",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_10_performance",
+        "description": "test-workspace.lessons.lesson_10_performance",
+        "peekOfCode": "class ResourcePool:\n    \"\"\"资源池\"\"\"\n    def __init__(self, factory: Callable, max_size: int = 10):\n        self.factory = factory\n        self.max_size = max_size\n        self.available = []\n        self.in_use = []\n        self.lock = threading.Lock()\n    def acquire(self) -> Any:\n        \"\"\"获取资源\"\"\"",
+        "detail": "test-workspace.lessons.lesson_10_performance",
+        "documentation": {}
+    },
+    {
+        "label": "PerformanceMonitor",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_10_performance",
+        "description": "test-workspace.lessons.lesson_10_performance",
+        "peekOfCode": "class PerformanceMonitor:\n    \"\"\"性能监控器\"\"\"\n    def __init__(self):\n        self.metrics = {}\n        self.lock = threading.Lock()\n    def record(self, name: str, duration: float, success: bool = True):\n        \"\"\"记录性能指标\"\"\"\n        with self.lock:\n            if name not in self.metrics:\n                self.metrics[name] = {",
+        "detail": "test-workspace.lessons.lesson_10_performance",
+        "documentation": {}
+    },
+    {
+        "label": "cached",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_10_performance",
+        "description": "test-workspace.lessons.lesson_10_performance",
+        "peekOfCode": "def cached(ttl: Optional[float] = None, max_size: int = 100):\n    \"\"\"缓存装饰器\"\"\"\n    cache = LRUCache(max_size=max_size)\n    def decorator(func):\n        @wraps(func)\n        def wrapper(*args, **kwargs):\n            # 生成缓存键\n            key_parts = [func.__name__] + [str(arg) for arg in args] + [f\"{k}={v}\" for k, v in sorted(kwargs.items())]\n            key = hashlib.md5(\"|\".join(key_parts).encode()).hexdigest()\n            # 尝试从缓存获取",
+        "detail": "test-workspace.lessons.lesson_10_performance",
+        "documentation": {}
+    },
+    {
+        "label": "monitor",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_10_performance",
+        "description": "test-workspace.lessons.lesson_10_performance",
+        "peekOfCode": "def monitor(name: str):\n    \"\"\"性能监控装饰器\"\"\"\n    monitor_instance = PerformanceMonitor()\n    def decorator(func):\n        @wraps(func)\n        def wrapper(*args, **kwargs):\n            start = time.time()\n            try:\n                result = func(*args, **kwargs)\n                duration = time.time() - start",
+        "detail": "test-workspace.lessons.lesson_10_performance",
+        "documentation": {}
+    },
+    {
+        "label": "expensive_calculation",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_10_performance",
+        "description": "test-workspace.lessons.lesson_10_performance",
+        "peekOfCode": "def expensive_calculation(n: int) -> int:\n    \"\"\"\n    昂贵的计算（模拟耗时操作）\n    Args:\n        n: 计算参数\n    Returns:\n        计算结果\n    \"\"\"\n    time.sleep(0.5)  # 模拟耗时\n    return sum(range(n + 1))",
+        "detail": "test-workspace.lessons.lesson_10_performance",
+        "documentation": {}
+    },
+    {
+        "label": "simulate_api_call",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_10_performance",
+        "description": "test-workspace.lessons.lesson_10_performance",
+        "peekOfCode": "def simulate_api_call(endpoint: str, delay: float = 0.1) -> Dict:\n    \"\"\"\n    模拟 API 调用\n    Args:\n        endpoint: API 端点\n        delay: 延迟时间\n    Returns:\n        API 响应\n    \"\"\"\n    time.sleep(delay)",
+        "detail": "test-workspace.lessons.lesson_10_performance",
+        "documentation": {}
+    },
+    {
+        "label": "example_1_cache",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_10_performance",
+        "description": "test-workspace.lessons.lesson_10_performance",
+        "peekOfCode": "def example_1_cache():\n    \"\"\"示例 1: 缓存优化\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 1: 缓存优化\")\n    print(\"=\"*60)\n    # 第一次调用（不缓存）\n    print(\"\\n第一次调用（不缓存）:\")\n    start = time.time()\n    result1 = expensive_calculation.invoke({\"n\": 1000})\n    elapsed1 = time.time() - start",
+        "detail": "test-workspace.lessons.lesson_10_performance",
+        "documentation": {}
+    },
+    {
+        "label": "example_2_batch_processing",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_10_performance",
+        "description": "test-workspace.lessons.lesson_10_performance",
+        "peekOfCode": "def example_2_batch_processing():\n    \"\"\"示例 2: 批量处理\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 2: 批量处理\")\n    print(\"=\"*60)\n    processor = BatchProcessor(batch_size=5, timeout=2.0)\n    # 模拟批量处理 API 调用\n    items = [f\"item_{i}\" for i in range(13)]\n    batches = []\n    print(\"\\n添加项目到批处理缓冲区:\")",
+        "detail": "test-workspace.lessons.lesson_10_performance",
+        "documentation": {}
+    },
+    {
+        "label": "example_3_lazy_loading",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_10_performance",
+        "description": "test-workspace.lessons.lesson_10_performance",
+        "peekOfCode": "def example_3_lazy_loading():\n    \"\"\"示例 3: 懒加载\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 3: 懒加载\")\n    print(\"=\"*60)\n    def load_large_data():\n        \"\"\"加载大数据（模拟）\"\"\"\n        print(\"  ⏳ 正在加载数据...\")\n        time.sleep(0.5)\n        return {\"data\": [i for i in range(1000)], \"loaded\": True}",
+        "detail": "test-workspace.lessons.lesson_10_performance",
+        "documentation": {}
+    },
+    {
+        "label": "example_4_resource_pool",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_10_performance",
+        "description": "test-workspace.lessons.lesson_10_performance",
+        "peekOfCode": "def example_4_resource_pool():\n    \"\"\"示例 4: 资源池\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 4: 资源池\")\n    print(\"=\"*60)\n    # 创建资源池（模拟数据库连接）\n    pool = ResourcePool(\n        factory=lambda: {\"connection\": f\"conn_{time.time():.0f}\", \"in_use\": False},\n        max_size=3\n    )",
+        "detail": "test-workspace.lessons.lesson_10_performance",
+        "documentation": {}
+    },
+    {
+        "label": "example_5_performance_monitor",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_10_performance",
+        "description": "test-workspace.lessons.lesson_10_performance",
+        "peekOfCode": "def example_5_performance_monitor():\n    \"\"\"示例 5: 性能监控\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 5: 性能监控\")\n    print(\"=\"*60)\n    # 多次调用 API\n    print(\"\\n执行多次 API 调用...\")\n    for i in range(5):\n        simulate_api_call.invoke({\"endpoint\": f\"/api/data{i}\", \"delay\": 0.1})\n    for i in range(3):",
+        "detail": "test-workspace.lessons.lesson_10_performance",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_10_performance",
+        "description": "test-workspace.lessons.lesson_10_performance",
+        "peekOfCode": "def main():\n    \"\"\"运行所有示例\"\"\"\n    print(\"\\n\" + \"🎓\".center(60, \"=\"))\n    print(\"Lesson 10: Skill 的性能优化\".center(60))\n    print(\"\".center(60, \"=\"))\n    # 运行示例\n    example_1_cache()\n    example_2_batch_processing()\n    example_3_lazy_loading()\n    example_4_resource_pool()",
+        "detail": "test-workspace.lessons.lesson_10_performance",
+        "documentation": {}
+    },
+    {
+        "label": "Attraction",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_11_travel_skills",
+        "description": "test-workspace.lessons.lesson_11_travel_skills",
+        "peekOfCode": "class Attraction(BaseModel):\n    \"\"\"景点信息\"\"\"\n    name: str\n    description: str\n    rating: float\n    price: float\n    recommended_time: str\n    category: str\nclass Restaurant(BaseModel):\n    \"\"\"餐厅信息\"\"\"",
+        "detail": "test-workspace.lessons.lesson_11_travel_skills",
+        "documentation": {}
+    },
+    {
+        "label": "Restaurant",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_11_travel_skills",
+        "description": "test-workspace.lessons.lesson_11_travel_skills",
+        "peekOfCode": "class Restaurant(BaseModel):\n    \"\"\"餐厅信息\"\"\"\n    name: str\n    cuisine: str\n    price_level: int  # 1-5\n    rating: float\n    address: str\nclass Hotel(BaseModel):\n    \"\"\"酒店信息\"\"\"\n    name: str",
+        "detail": "test-workspace.lessons.lesson_11_travel_skills",
+        "documentation": {}
+    },
+    {
+        "label": "Hotel",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_11_travel_skills",
+        "description": "test-workspace.lessons.lesson_11_travel_skills",
+        "peekOfCode": "class Hotel(BaseModel):\n    \"\"\"酒店信息\"\"\"\n    name: str\n    star_rating: int\n    price_per_night: float\n    rating: float\n    location: str\nclass Flight(BaseModel):\n    \"\"\"航班信息\"\"\"\n    airline: str",
+        "detail": "test-workspace.lessons.lesson_11_travel_skills",
+        "documentation": {}
+    },
+    {
+        "label": "Flight",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_11_travel_skills",
+        "description": "test-workspace.lessons.lesson_11_travel_skills",
+        "peekOfCode": "class Flight(BaseModel):\n    \"\"\"航班信息\"\"\"\n    airline: str\n    flight_number: str\n    departure_time: str\n    arrival_time: str\n    price: float\n    duration: str\nclass TravelPlan(BaseModel):\n    \"\"\"旅行计划\"\"\"",
+        "detail": "test-workspace.lessons.lesson_11_travel_skills",
+        "documentation": {}
+    },
+    {
+        "label": "TravelPlan",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_11_travel_skills",
+        "description": "test-workspace.lessons.lesson_11_travel_skills",
+        "peekOfCode": "class TravelPlan(BaseModel):\n    \"\"\"旅行计划\"\"\"\n    city: str\n    budget: float\n    days: int\n    start_date: str\n    attractions: List[Attraction]\n    restaurants: List[Restaurant]\n    hotel: Optional[Hotel]\n    flight: Optional[Flight]",
+        "detail": "test-workspace.lessons.lesson_11_travel_skills",
+        "documentation": {}
+    },
+    {
+        "label": "TravelDatabase",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_11_travel_skills",
+        "description": "test-workspace.lessons.lesson_11_travel_skills",
+        "peekOfCode": "class TravelDatabase:\n    \"\"\"旅游数据库（模拟）\"\"\"\n    def __init__(self):\n        self.cities = {\n            \"北京\": {\n                \"attractions\": [\n                    Attraction(\n                        name=\"故宫\",\n                        description=\"中国明清两代的皇家宫殿，世界文化遗产\",\n                        rating=4.9,",
+        "detail": "test-workspace.lessons.lesson_11_travel_skills",
+        "documentation": {}
+    },
+    {
+        "label": "TravelSkills",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_11_travel_skills",
+        "description": "test-workspace.lessons.lesson_11_travel_skills",
+        "peekOfCode": "class TravelSkills:\n    \"\"\"旅游 Skills 集合\"\"\"\n    def __init__(self):\n        self.db = TravelDatabase()\n    @tool\n    def search_attractions(self, city: str, category: Optional[str] = None, limit: int = 5) -> str:\n        \"\"\"\n        搜索城市景点\n        Args:\n            city: 城市名称",
+        "detail": "test-workspace.lessons.lesson_11_travel_skills",
+        "documentation": {}
+    },
+    {
+        "label": "TravelOrchestrator",
+        "kind": 6,
+        "importPath": "test-workspace.lessons.lesson_11_travel_skills",
+        "description": "test-workspace.lessons.lesson_11_travel_skills",
+        "peekOfCode": "class TravelOrchestrator:\n    \"\"\"旅行规划编排器\"\"\"\n    def __init__(self):\n        self.skills = TravelSkills()\n    def plan_complete_trip(self, params: Dict) -> Dict:\n        \"\"\"\n        规划完整旅行\n        Args:\n            params: 包含 city, days, budget, interests 的字典\n        Returns:",
+        "detail": "test-workspace.lessons.lesson_11_travel_skills",
+        "documentation": {}
+    },
+    {
+        "label": "example_1_basic_search",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_11_travel_skills",
+        "description": "test-workspace.lessons.lesson_11_travel_skills",
+        "peekOfCode": "def example_1_basic_search():\n    \"\"\"示例 1: 基础搜索\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 1: 基础搜索\")\n    print(\"=\"*60)\n    skills = TravelSkills()\n    # 搜索景点\n    print(\"\\n搜索北京景点:\")\n    print(skills.search_attractions.invoke({\"city\": \"北京\"}))\n    # 搜索餐厅",
+        "detail": "test-workspace.lessons.lesson_11_travel_skills",
+        "documentation": {}
+    },
+    {
+        "label": "example_2_weather_and_budget",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_11_travel_skills",
+        "description": "test-workspace.lessons.lesson_11_travel_skills",
+        "peekOfCode": "def example_2_weather_and_budget():\n    \"\"\"示例 2: 天气和预算\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 2: 天气和预算\")\n    print(\"=\"*60)\n    skills = TravelSkills()\n    # 查询天气\n    print(\"\\n查询天气:\")\n    print(skills.check_weather.invoke({\"city\": \"北京\", \"days\": 3}))\n    # 计算预算",
+        "detail": "test-workspace.lessons.lesson_11_travel_skills",
+        "documentation": {}
+    },
+    {
+        "label": "example_3_create_itinerary",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_11_travel_skills",
+        "description": "test-workspace.lessons.lesson_11_travel_skills",
+        "peekOfCode": "def example_3_create_itinerary():\n    \"\"\"示例 3: 创建行程\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 3: 创建行程\")\n    print(\"=\"*60)\n    skills = TravelSkills()\n    itinerary = skills.create_itinerary.invoke({\n        \"city\": \"北京\",\n        \"days\": 3,\n        \"interests\": [\"历史文化\", \"自然风光\"]",
+        "detail": "test-workspace.lessons.lesson_11_travel_skills",
+        "documentation": {}
+    },
+    {
+        "label": "example_4_complete_plan",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_11_travel_skills",
+        "description": "test-workspace.lessons.lesson_11_travel_skills",
+        "peekOfCode": "def example_4_complete_plan():\n    \"\"\"示例 4: 完整旅行计划\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 4: 完整旅行计划\")\n    print(\"=\"*60)\n    orchestrator = TravelOrchestrator()\n    plan = orchestrator.plan_complete_trip({\n        \"city\": \"北京\",\n        \"days\": 3,\n        \"budget\": 5000,",
+        "detail": "test-workspace.lessons.lesson_11_travel_skills",
+        "documentation": {}
+    },
+    {
+        "label": "example_5_multiple_cities",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_11_travel_skills",
+        "description": "test-workspace.lessons.lesson_11_travel_skills",
+        "peekOfCode": "def example_5_multiple_cities():\n    \"\"\"示例 5: 多城市对比\"\"\"\n    print(\"\\n\" + \"=\"*60)\n    print(\"示例 5: 多城市对比\")\n    print(\"=\"*60)\n    skills = TravelSkills()\n    cities = [\"北京\", \"上海\", \"杭州\"]\n    budget = 3000\n    days = 2\n    print(f\"\\n对比 {len(cities)} 个城市的 2 天游（预算 ¥{budget}）:\\n\")",
+        "detail": "test-workspace.lessons.lesson_11_travel_skills",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "test-workspace.lessons.lesson_11_travel_skills",
+        "description": "test-workspace.lessons.lesson_11_travel_skills",
+        "peekOfCode": "def main():\n    \"\"\"运行所有示例\"\"\"\n    print(\"\\n\" + \"🎓\".center(60, \"=\"))\n    print(\"Lesson 11: 旅游智能体 Skill 系统\".center(60))\n    print(\"\".center(60, \"=\"))\n    # 运行示例\n    example_1_basic_search()\n    example_2_weather_and_budget()\n    example_3_create_itinerary()\n    example_4_complete_plan()",
+        "detail": "test-workspace.lessons.lesson_11_travel_skills",
+        "documentation": {}
+    },
+    {
+        "label": "llm",
+        "kind": 5,
+        "importPath": "test-workspace.agent-mcp",
+        "description": "test-workspace.agent-mcp",
+        "peekOfCode": "llm = init_chat_model(model=\"deepseek-chat\",api_key=os.getenv(\"DEEPSEEK_API_KEY\"),base_url=\"https://api.deepseek.com/v1\")\nasync def main():\n    mcp_client = MultiServerMCPClient({\n        # \"chrome-devtools\": {\n        #     \"transport\": \"stdio\",\n        #     \"command\": \"npx\",\n        #     \"args\": [\"-y\", \"chrome-devtools-mcp@latest\"]\n        # }\n        \"chrome-devtools\": {\n            # chrome-devtools-mcp 通过 npx 直接调用，使用 stdio 传输",
+        "detail": "test-workspace.agent-mcp",
+        "documentation": {}
+    },
+    {
+        "label": "model",
+        "kind": 5,
+        "importPath": "test-workspace.deep-agent-demo",
+        "description": "test-workspace.deep-agent-demo",
+        "peekOfCode": "model = init_chat_model(model=\"deepseek-chat\",api_key=os.getenv(\"DEEPSEEK_API_KEY\"),base_url=\"https://api.deepseek.com/v1\")\nres = model.invoke(\"你好\")\nprint(res)\ncheckpointer = MemorySaver()\nskill_url = \"https://raw.githubusercontent.com/langchain-ai/deepagents/refs/heads/main/libs/cli/examples/skills/langgraph-docs/SKILL.md\"\nwith urlopen(skill_url) as response:\n    skill_content = response.read().decode('utf-8')\nskills_files = {\n    \"/skills/langgraph-docs/SKILL.md\": create_file_data(skill_content)\n}",
+        "detail": "test-workspace.deep-agent-demo",
+        "documentation": {}
+    },
+    {
+        "label": "res",
+        "kind": 5,
+        "importPath": "test-workspace.deep-agent-demo",
+        "description": "test-workspace.deep-agent-demo",
+        "peekOfCode": "res = model.invoke(\"你好\")\nprint(res)\ncheckpointer = MemorySaver()\nskill_url = \"https://raw.githubusercontent.com/langchain-ai/deepagents/refs/heads/main/libs/cli/examples/skills/langgraph-docs/SKILL.md\"\nwith urlopen(skill_url) as response:\n    skill_content = response.read().decode('utf-8')\nskills_files = {\n    \"/skills/langgraph-docs/SKILL.md\": create_file_data(skill_content)\n}\nagent = create_deep_agent(",
+        "detail": "test-workspace.deep-agent-demo",
+        "documentation": {}
+    },
+    {
+        "label": "checkpointer",
+        "kind": 5,
+        "importPath": "test-workspace.deep-agent-demo",
+        "description": "test-workspace.deep-agent-demo",
+        "peekOfCode": "checkpointer = MemorySaver()\nskill_url = \"https://raw.githubusercontent.com/langchain-ai/deepagents/refs/heads/main/libs/cli/examples/skills/langgraph-docs/SKILL.md\"\nwith urlopen(skill_url) as response:\n    skill_content = response.read().decode('utf-8')\nskills_files = {\n    \"/skills/langgraph-docs/SKILL.md\": create_file_data(skill_content)\n}\nagent = create_deep_agent(\n    model=model,\n    skills=[\"/skills/\"],",
+        "detail": "test-workspace.deep-agent-demo",
+        "documentation": {}
+    },
+    {
+        "label": "skill_url",
+        "kind": 5,
+        "importPath": "test-workspace.deep-agent-demo",
+        "description": "test-workspace.deep-agent-demo",
+        "peekOfCode": "skill_url = \"https://raw.githubusercontent.com/langchain-ai/deepagents/refs/heads/main/libs/cli/examples/skills/langgraph-docs/SKILL.md\"\nwith urlopen(skill_url) as response:\n    skill_content = response.read().decode('utf-8')\nskills_files = {\n    \"/skills/langgraph-docs/SKILL.md\": create_file_data(skill_content)\n}\nagent = create_deep_agent(\n    model=model,\n    skills=[\"/skills/\"],\n    checkpointer=checkpointer,",
+        "detail": "test-workspace.deep-agent-demo",
+        "documentation": {}
+    },
+    {
+        "label": "skills_files",
+        "kind": 5,
+        "importPath": "test-workspace.deep-agent-demo",
+        "description": "test-workspace.deep-agent-demo",
+        "peekOfCode": "skills_files = {\n    \"/skills/langgraph-docs/SKILL.md\": create_file_data(skill_content)\n}\nagent = create_deep_agent(\n    model=model,\n    skills=[\"/skills/\"],\n    checkpointer=checkpointer,\n)\nresult = agent.invoke(\n    {",
+        "detail": "test-workspace.deep-agent-demo",
+        "documentation": {}
+    },
+    {
+        "label": "agent",
+        "kind": 5,
+        "importPath": "test-workspace.deep-agent-demo",
+        "description": "test-workspace.deep-agent-demo",
+        "peekOfCode": "agent = create_deep_agent(\n    model=model,\n    skills=[\"/skills/\"],\n    checkpointer=checkpointer,\n)\nresult = agent.invoke(\n    {\n        \"messages\": [\n            {\n                \"role\": \"user\",",
+        "detail": "test-workspace.deep-agent-demo",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "test-workspace.deep-agent-demo",
+        "description": "test-workspace.deep-agent-demo",
+        "peekOfCode": "result = agent.invoke(\n    {\n        \"messages\": [\n            {\n                \"role\": \"user\",\n                \"content\": \"What is langgraph?\",\n            }\n        ],\n        # Seed the default StateBackend's in-state filesystem (virtual paths must start with \"/\").\n        \"files\": skills_files",
+        "detail": "test-workspace.deep-agent-demo",
+        "documentation": {}
+    },
+    {
+        "label": "model",
+        "kind": 5,
+        "importPath": "test-workspace.deep-agent-skill",
+        "description": "test-workspace.deep-agent-skill",
+        "peekOfCode": "model = ChatDeepSeek(model_name=\"deepseek-chat\")\nagent = create_agent(model=model)\nres = agent.invoke({\"messages\": [{\"role\": \"user\", \"content\": \"你好，请问你好吗？\"}]})\nprint(res)",
+        "detail": "test-workspace.deep-agent-skill",
+        "documentation": {}
+    },
+    {
+        "label": "agent",
+        "kind": 5,
+        "importPath": "test-workspace.deep-agent-skill",
+        "description": "test-workspace.deep-agent-skill",
+        "peekOfCode": "agent = create_agent(model=model)\nres = agent.invoke({\"messages\": [{\"role\": \"user\", \"content\": \"你好，请问你好吗？\"}]})\nprint(res)",
+        "detail": "test-workspace.deep-agent-skill",
+        "documentation": {}
+    },
+    {
+        "label": "res",
+        "kind": 5,
+        "importPath": "test-workspace.deep-agent-skill",
+        "description": "test-workspace.deep-agent-skill",
+        "peekOfCode": "res = agent.invoke({\"messages\": [{\"role\": \"user\", \"content\": \"你好，请问你好吗？\"}]})\nprint(res)",
+        "detail": "test-workspace.deep-agent-skill",
+        "documentation": {}
+    },
+    {
+        "label": "model",
+        "kind": 5,
+        "importPath": "test-workspace.memory",
+        "description": "test-workspace.memory",
+        "peekOfCode": "model = init_chat_model(model=\"openai:qwen3.5-plus\",api_key=os.getenv(\"DASHSCOPE_API_KEY\"),base_url=\"https://dashscope.aliyuncs.com/compatible-mode/v1\")\n# model = ChatOpenAI(\n#     model=\"qwen3.5-plus\",  # 通义千问的模型名称\n#     api_key=os.getenv(\"DASHSCOPE_API_KEY\"),\n#     base_url=\"https://dashscope.aliyuncs.com/compatible-mode/v1\",\n#     temperature=0.7\n# )\nwith urlopen(\"https://raw.githubusercontent.com/langchain-ai/deepagents/refs/heads/main/examples/text-to-sql-agent/AGENTS.md\") as response:\n    agents_md = response.read().decode(\"utf-8\")\ncheckpointer = MemorySaver()",
+        "detail": "test-workspace.memory",
+        "documentation": {}
+    },
+    {
+        "label": "checkpointer",
+        "kind": 5,
+        "importPath": "test-workspace.memory",
+        "description": "test-workspace.memory",
+        "peekOfCode": "checkpointer = MemorySaver()\nagent = create_deep_agent(\n    model=model,\n    memory=[\n        \"/AGENTS.md\"\n    ],\n    checkpointer=checkpointer,\n)\nresult = agent.invoke(\n    {",
+        "detail": "test-workspace.memory",
+        "documentation": {}
+    },
+    {
+        "label": "agent",
+        "kind": 5,
+        "importPath": "test-workspace.memory",
+        "description": "test-workspace.memory",
+        "peekOfCode": "agent = create_deep_agent(\n    model=model,\n    memory=[\n        \"/AGENTS.md\"\n    ],\n    checkpointer=checkpointer,\n)\nresult = agent.invoke(\n    {\n        \"messages\": [",
+        "detail": "test-workspace.memory",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "test-workspace.memory",
+        "description": "test-workspace.memory",
+        "peekOfCode": "result = agent.invoke(\n    {\n        \"messages\": [\n            {\n                \"role\": \"user\",\n                \"content\": \"Please tell me what's in your memory files.\",\n            }\n        ],\n        # Seed the default StateBackend's in-state filesystem (virtual paths must start with \"/\").\n        \"files\": {\"/AGENTS.md\": create_file_data(agents_md)},",
+        "detail": "test-workspace.memory",
+        "documentation": {}
+    },
+    {
+        "label": "QueryRequest",
+        "kind": 6,
+        "importPath": "test-workspace.paper-rag-trulens",
+        "description": "test-workspace.paper-rag-trulens",
+        "peekOfCode": "class QueryRequest(BaseModel):\n    query: str\n    similarity_top_k: Optional[int] = 10\n    enable_trulens: Optional[bool] = True\nclass QueryResponse(BaseModel):\n    answer: str\n    source_nodes: list[dict]\n    trulens_record_id: Optional[str] = None\n@app.post(\"/query\", response_model=QueryResponse)\nasync def query_documents(request: QueryRequest):",
+        "detail": "test-workspace.paper-rag-trulens",
+        "documentation": {}
+    },
+    {
+        "label": "QueryResponse",
+        "kind": 6,
+        "importPath": "test-workspace.paper-rag-trulens",
+        "description": "test-workspace.paper-rag-trulens",
+        "peekOfCode": "class QueryResponse(BaseModel):\n    answer: str\n    source_nodes: list[dict]\n    trulens_record_id: Optional[str] = None\n@app.post(\"/query\", response_model=QueryResponse)\nasync def query_documents(request: QueryRequest):\n    try:\n        # 使用 Trulens 包装的查询引擎\n        if request.enable_trulens:\n            with tru_query_engine as recording:",
+        "detail": "test-workspace.paper-rag-trulens",
+        "documentation": {}
+    },
+    {
+        "label": "tru",
+        "kind": 5,
+        "importPath": "test-workspace.paper-rag-trulens",
+        "description": "test-workspace.paper-rag-trulens",
+        "peekOfCode": "tru = Tru()\n# 设置日志输出级别为 DEBUG\n# logging.basicConfig(stream=sys.stdout, level=logging.DEBUG)\n# logging.getLogger().addHandler(logging.StreamHandler(stream=sys.stdout))\nSettings.llm = DeepSeek(model=\"deepseek-chat\",temperature=1)\nSettings.embed_model = HuggingFaceEmbedding(model_name=\"BAAI/bge-small-zh-v1.5\")\npaper_vector_store_path = Path(\"../rag-project/china-40-vector-store\")\npaper_vector_store_index = \"china-40-vector-index\"\nindex = None\nif  not Path(paper_vector_store_path).exists():",
+        "detail": "test-workspace.paper-rag-trulens",
+        "documentation": {}
+    },
+    {
+        "label": "Settings.llm",
+        "kind": 5,
+        "importPath": "test-workspace.paper-rag-trulens",
+        "description": "test-workspace.paper-rag-trulens",
+        "peekOfCode": "Settings.llm = DeepSeek(model=\"deepseek-chat\",temperature=1)\nSettings.embed_model = HuggingFaceEmbedding(model_name=\"BAAI/bge-small-zh-v1.5\")\npaper_vector_store_path = Path(\"../rag-project/china-40-vector-store\")\npaper_vector_store_index = \"china-40-vector-index\"\nindex = None\nif  not Path(paper_vector_store_path).exists():\n    documents = SimpleDirectoryReader(input_dir=\"../rag-project/data\").load_data()\n    index = VectorStoreIndex.from_documents(documents,show_progress=True,transformations=[SentenceSplitter(chunk_size=1024,chunk_overlap=150)])\n    index.set_index_id(paper_vector_store_index)\n    index.storage_context.persist(persist_dir=paper_vector_store_path)",
+        "detail": "test-workspace.paper-rag-trulens",
+        "documentation": {}
+    },
+    {
+        "label": "Settings.embed_model",
+        "kind": 5,
+        "importPath": "test-workspace.paper-rag-trulens",
+        "description": "test-workspace.paper-rag-trulens",
+        "peekOfCode": "Settings.embed_model = HuggingFaceEmbedding(model_name=\"BAAI/bge-small-zh-v1.5\")\npaper_vector_store_path = Path(\"../rag-project/china-40-vector-store\")\npaper_vector_store_index = \"china-40-vector-index\"\nindex = None\nif  not Path(paper_vector_store_path).exists():\n    documents = SimpleDirectoryReader(input_dir=\"../rag-project/data\").load_data()\n    index = VectorStoreIndex.from_documents(documents,show_progress=True,transformations=[SentenceSplitter(chunk_size=1024,chunk_overlap=150)])\n    index.set_index_id(paper_vector_store_index)\n    index.storage_context.persist(persist_dir=paper_vector_store_path)\nelse:",
+        "detail": "test-workspace.paper-rag-trulens",
+        "documentation": {}
+    },
+    {
+        "label": "paper_vector_store_path",
+        "kind": 5,
+        "importPath": "test-workspace.paper-rag-trulens",
+        "description": "test-workspace.paper-rag-trulens",
+        "peekOfCode": "paper_vector_store_path = Path(\"../rag-project/china-40-vector-store\")\npaper_vector_store_index = \"china-40-vector-index\"\nindex = None\nif  not Path(paper_vector_store_path).exists():\n    documents = SimpleDirectoryReader(input_dir=\"../rag-project/data\").load_data()\n    index = VectorStoreIndex.from_documents(documents,show_progress=True,transformations=[SentenceSplitter(chunk_size=1024,chunk_overlap=150)])\n    index.set_index_id(paper_vector_store_index)\n    index.storage_context.persist(persist_dir=paper_vector_store_path)\nelse:\n    storage_context = StorageContext.from_defaults(persist_dir=str(paper_vector_store_path))",
+        "detail": "test-workspace.paper-rag-trulens",
+        "documentation": {}
+    },
+    {
+        "label": "paper_vector_store_index",
+        "kind": 5,
+        "importPath": "test-workspace.paper-rag-trulens",
+        "description": "test-workspace.paper-rag-trulens",
+        "peekOfCode": "paper_vector_store_index = \"china-40-vector-index\"\nindex = None\nif  not Path(paper_vector_store_path).exists():\n    documents = SimpleDirectoryReader(input_dir=\"../rag-project/data\").load_data()\n    index = VectorStoreIndex.from_documents(documents,show_progress=True,transformations=[SentenceSplitter(chunk_size=1024,chunk_overlap=150)])\n    index.set_index_id(paper_vector_store_index)\n    index.storage_context.persist(persist_dir=paper_vector_store_path)\nelse:\n    storage_context = StorageContext.from_defaults(persist_dir=str(paper_vector_store_path))\n    index = load_index_from_storage(storage_context=storage_context, index_id=paper_vector_store_index)",
+        "detail": "test-workspace.paper-rag-trulens",
+        "documentation": {}
+    },
+    {
+        "label": "index",
+        "kind": 5,
+        "importPath": "test-workspace.paper-rag-trulens",
+        "description": "test-workspace.paper-rag-trulens",
+        "peekOfCode": "index = None\nif  not Path(paper_vector_store_path).exists():\n    documents = SimpleDirectoryReader(input_dir=\"../rag-project/data\").load_data()\n    index = VectorStoreIndex.from_documents(documents,show_progress=True,transformations=[SentenceSplitter(chunk_size=1024,chunk_overlap=150)])\n    index.set_index_id(paper_vector_store_index)\n    index.storage_context.persist(persist_dir=paper_vector_store_path)\nelse:\n    storage_context = StorageContext.from_defaults(persist_dir=str(paper_vector_store_path))\n    index = load_index_from_storage(storage_context=storage_context, index_id=paper_vector_store_index)\n# 创建查询引擎",
+        "detail": "test-workspace.paper-rag-trulens",
+        "documentation": {}
+    },
+    {
+        "label": "query_engine",
+        "kind": 5,
+        "importPath": "test-workspace.paper-rag-trulens",
+        "description": "test-workspace.paper-rag-trulens",
+        "peekOfCode": "query_engine = index.as_query_engine(similarity_top_k=10)\n# 设置 Trulens 反馈指标\nprovider = OpenAI(model_engine=\"glm-5\",api_key=os.getenv(\"DASHSCOPE_API_KEY\"),base_url=\"https://dashscope.aliyuncs.com/compatible-mode/v1\")\n# 1. 相关性评估 - 检查回答是否与查询相关\nf_relevance = Feedback(\n    provider.relevance_with_cot_reasons,\n    name=\"Answer Relevance\"\n).on_input_output()\n# 2. 忠实度评估 - 检查回答是否基于提供的上下文\nf_faithfulness = Feedback(",
+        "detail": "test-workspace.paper-rag-trulens",
+        "documentation": {}
+    },
+    {
+        "label": "provider",
+        "kind": 5,
+        "importPath": "test-workspace.paper-rag-trulens",
+        "description": "test-workspace.paper-rag-trulens",
+        "peekOfCode": "provider = OpenAI(model_engine=\"glm-5\",api_key=os.getenv(\"DASHSCOPE_API_KEY\"),base_url=\"https://dashscope.aliyuncs.com/compatible-mode/v1\")\n# 1. 相关性评估 - 检查回答是否与查询相关\nf_relevance = Feedback(\n    provider.relevance_with_cot_reasons,\n    name=\"Answer Relevance\"\n).on_input_output()\n# 2. 忠实度评估 - 检查回答是否基于提供的上下文\nf_faithfulness = Feedback(\n    provider.faithfulness_with_cot_reasons,\n    name=\"Faithfulness\"",
+        "detail": "test-workspace.paper-rag-trulens",
+        "documentation": {}
+    },
+    {
+        "label": "f_relevance",
+        "kind": 5,
+        "importPath": "test-workspace.paper-rag-trulens",
+        "description": "test-workspace.paper-rag-trulens",
+        "peekOfCode": "f_relevance = Feedback(\n    provider.relevance_with_cot_reasons,\n    name=\"Answer Relevance\"\n).on_input_output()\n# 2. 忠实度评估 - 检查回答是否基于提供的上下文\nf_faithfulness = Feedback(\n    provider.faithfulness_with_cot_reasons,\n    name=\"Faithfulness\"\n).on(Select.RecordCalls.retrieve.recs.context).on_output()\n# 3. 上下文相关性 - 检查检索到的上下文是否与查询相关",
+        "detail": "test-workspace.paper-rag-trulens",
+        "documentation": {}
+    },
+    {
+        "label": "f_faithfulness",
+        "kind": 5,
+        "importPath": "test-workspace.paper-rag-trulens",
+        "description": "test-workspace.paper-rag-trulens",
+        "peekOfCode": "f_faithfulness = Feedback(\n    provider.faithfulness_with_cot_reasons,\n    name=\"Faithfulness\"\n).on(Select.RecordCalls.retrieve.recs.context).on_output()\n# 3. 上下文相关性 - 检查检索到的上下文是否与查询相关\nf_context_relevance = Feedback(\n    provider.context_relevance_with_cot_reasons,\n    name=\"Context Relevance\"\n).on_input().on(Select.RecordCalls.retrieve.recs.context)\n# 创建 Trulens 包装的查询引擎",
+        "detail": "test-workspace.paper-rag-trulens",
+        "documentation": {}
+    },
+    {
+        "label": "f_context_relevance",
+        "kind": 5,
+        "importPath": "test-workspace.paper-rag-trulens",
+        "description": "test-workspace.paper-rag-trulens",
+        "peekOfCode": "f_context_relevance = Feedback(\n    provider.context_relevance_with_cot_reasons,\n    name=\"Context Relevance\"\n).on_input().on(Select.RecordCalls.retrieve.recs.context)\n# 创建 Trulens 包装的查询引擎\ntru_query_engine = TruLlama(\n    query_engine,\n    app_id=\"paper_rag_system\",\n    feedbacks=[f_relevance, f_faithfulness, f_context_relevance]\n)",
+        "detail": "test-workspace.paper-rag-trulens",
+        "documentation": {}
+    },
+    {
+        "label": "tru_query_engine",
+        "kind": 5,
+        "importPath": "test-workspace.paper-rag-trulens",
+        "description": "test-workspace.paper-rag-trulens",
+        "peekOfCode": "tru_query_engine = TruLlama(\n    query_engine,\n    app_id=\"paper_rag_system\",\n    feedbacks=[f_relevance, f_faithfulness, f_context_relevance]\n)\n# FastAPI 应用\napp = FastAPI(title=\"论文查询服务（Trulens集成）\", description=\"基于 LlamaIndex 的文档问答服务，支持 Trulens 追踪和评估\")\nclass QueryRequest(BaseModel):\n    query: str\n    similarity_top_k: Optional[int] = 10",
+        "detail": "test-workspace.paper-rag-trulens",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "test-workspace.paper-rag-trulens",
+        "description": "test-workspace.paper-rag-trulens",
+        "peekOfCode": "app = FastAPI(title=\"论文查询服务（Trulens集成）\", description=\"基于 LlamaIndex 的文档问答服务，支持 Trulens 追踪和评估\")\nclass QueryRequest(BaseModel):\n    query: str\n    similarity_top_k: Optional[int] = 10\n    enable_trulens: Optional[bool] = True\nclass QueryResponse(BaseModel):\n    answer: str\n    source_nodes: list[dict]\n    trulens_record_id: Optional[str] = None\n@app.post(\"/query\", response_model=QueryResponse)",
+        "detail": "test-workspace.paper-rag-trulens",
+        "documentation": {}
+    },
+    {
+        "label": "StoryOutput",
+        "kind": 6,
+        "importPath": "test-workspace.story-agent",
+        "description": "test-workspace.story-agent",
+        "peekOfCode": "class StoryOutput(BaseModel):\n    \"\"\"故事的结构化输出\"\"\"\n    title: str = Field(description=\"故事的标题\")\n    outline: str = Field(description=\"故事的大纲，包括背景、冲突、解决方案、结局\")\n    content: str = Field(description=\"故事的正文内容\")\n# LLM = ChatOpenAI(model=\"deepseek-chat\",api_key=os.getenv(\"DEEPSEEK_API_KEY\"),base_url=\"https://api.deepseek.com/v1\")\nLLM = init_chat_model(model=\"deepseek-chat\",api_key=os.getenv(\"DEEPSEEK_API_KEY\"),base_url=\"https://api.deepseek.com/v1\")\n# 使用 with_structured_output 设置结构化输出\nstructured_llm = LLM.with_structured_output(StoryOutput)\n# 一次性生成完整故事",
+        "detail": "test-workspace.story-agent",
+        "documentation": {}
+    },
+    {
+        "label": "LLM",
+        "kind": 5,
+        "importPath": "test-workspace.story-agent",
+        "description": "test-workspace.story-agent",
+        "peekOfCode": "LLM = init_chat_model(model=\"deepseek-chat\",api_key=os.getenv(\"DEEPSEEK_API_KEY\"),base_url=\"https://api.deepseek.com/v1\")\n# 使用 with_structured_output 设置结构化输出\nstructured_llm = LLM.with_structured_output(StoryOutput)\n# 一次性生成完整故事\nstory_prompt = ChatPromptTemplate.from_template(\"\"\"\n【指令】\n请你创作一篇关于{topic}，字数约3000字。要求逻辑自洽，情节紧凑，并蕴含深刻主题。\n【故事核心框架】\n类型与基调：硬科幻风格，基调偏向严肃、悬疑，带有对宇宙法则的哲思。\n核心冲突：基于\"猜疑链\"与\"技术爆炸\"概念。人类首次接收到一个遥远外星文明发来的、看似友好的技术蓝图包。然而，地球科学界围绕是否应该按此蓝图建造一个巨型装置（\"共鸣器\"）产生分裂：一方认为这是文明的飞跃契机；另一方则怀疑这是某种未知的\"宇宙陷阱\"或武器前奏。",
+        "detail": "test-workspace.story-agent",
+        "documentation": {}
+    },
+    {
+        "label": "structured_llm",
+        "kind": 5,
+        "importPath": "test-workspace.story-agent",
+        "description": "test-workspace.story-agent",
+        "peekOfCode": "structured_llm = LLM.with_structured_output(StoryOutput)\n# 一次性生成完整故事\nstory_prompt = ChatPromptTemplate.from_template(\"\"\"\n【指令】\n请你创作一篇关于{topic}，字数约3000字。要求逻辑自洽，情节紧凑，并蕴含深刻主题。\n【故事核心框架】\n类型与基调：硬科幻风格，基调偏向严肃、悬疑，带有对宇宙法则的哲思。\n核心冲突：基于\"猜疑链\"与\"技术爆炸\"概念。人类首次接收到一个遥远外星文明发来的、看似友好的技术蓝图包。然而，地球科学界围绕是否应该按此蓝图建造一个巨型装置（\"共鸣器\"）产生分裂：一方认为这是文明的飞跃契机；另一方则怀疑这是某种未知的\"宇宙陷阱\"或武器前奏。\n主角设定：李映，一位年轻但极具声望的量子物理学家，也是\"谨慎派\"的代表。他性格多疑但富有责任感，动机是防止人类因冒进而遭遇灭顶之灾。\n【进阶世界观与主题】",
+        "detail": "test-workspace.story-agent",
+        "documentation": {}
+    },
+    {
+        "label": "story_prompt",
+        "kind": 5,
+        "importPath": "test-workspace.story-agent",
+        "description": "test-workspace.story-agent",
+        "peekOfCode": "story_prompt = ChatPromptTemplate.from_template(\"\"\"\n【指令】\n请你创作一篇关于{topic}，字数约3000字。要求逻辑自洽，情节紧凑，并蕴含深刻主题。\n【故事核心框架】\n类型与基调：硬科幻风格，基调偏向严肃、悬疑，带有对宇宙法则的哲思。\n核心冲突：基于\"猜疑链\"与\"技术爆炸\"概念。人类首次接收到一个遥远外星文明发来的、看似友好的技术蓝图包。然而，地球科学界围绕是否应该按此蓝图建造一个巨型装置（\"共鸣器\"）产生分裂：一方认为这是文明的飞跃契机；另一方则怀疑这是某种未知的\"宇宙陷阱\"或武器前奏。\n主角设定：李映，一位年轻但极具声望的量子物理学家，也是\"谨慎派\"的代表。他性格多疑但富有责任感，动机是防止人类因冒进而遭遇灭顶之灾。\n【进阶世界观与主题】\n外星文明设定：发送蓝图的文明被称为\"默言者\"。人类对其几乎一无所知，仅从信号特征推测其科技水平远超人类（可能达到卡尔达肖夫II型文明水平，能利用恒星级别能量）。他们的沟通方式极度简洁，只发送数据，从不解释。\n独特科技概念：\"共鸣器\"并非传统引擎或武器。根据蓝图，它旨在与宇宙的\"底层量子海\"产生共振。支持者认为它能提供无限清洁能源；反对者（如李映）担心共振会像\"二向箔\"一样，不可逆地改变太阳系局部的物理规律（例如，缓慢提高普朗克常数，最终使所有化学反应停止）。",
+        "detail": "test-workspace.story-agent",
+        "documentation": {}
+    },
+    {
+        "label": "story_chain",
+        "kind": 5,
+        "importPath": "test-workspace.story-agent",
+        "description": "test-workspace.story-agent",
+        "peekOfCode": "story_chain = story_prompt | structured_llm\n# 流式生成并收集完整结果\ntitle, outline, content = \"\", \"\", \"\"\nindex = 0\nwith open(\"story.txt\", \"a\", encoding=\"utf-8\") as f:\n    for chunk in story_chain.stream({\"topic\": \"地球与外星文明的科幻短篇小说\"}):\n        index += 1\n        # 流式打印\n        print(chunk)\n        if hasattr(chunk, \"title\"):",
+        "detail": "test-workspace.story-agent",
+        "documentation": {}
+    },
+    {
+        "label": "index",
+        "kind": 5,
+        "importPath": "test-workspace.story-agent",
+        "description": "test-workspace.story-agent",
+        "peekOfCode": "index = 0\nwith open(\"story.txt\", \"a\", encoding=\"utf-8\") as f:\n    for chunk in story_chain.stream({\"topic\": \"地球与外星文明的科幻短篇小说\"}):\n        index += 1\n        # 流式打印\n        print(chunk)\n        if hasattr(chunk, \"title\"):\n            title = chunk.title\n        if hasattr(chunk, \"outline\"):\n            outline = chunk.outline",
+        "detail": "test-workspace.story-agent",
+        "documentation": {}
+    },
+    {
+        "label": "Attraction",
+        "kind": 6,
+        "importPath": "test-workspace.travel_agent",
+        "description": "test-workspace.travel_agent",
+        "peekOfCode": "class Attraction(BaseModel):\n    \"\"\"景点信息\"\"\"\n    name: str = Field(description=\"景点名称\")\n    description: str = Field(description=\"景点描述和特色\")\n    recommended_time: str = Field(description=\"建议游览时长\")\nclass Food(BaseModel):\n    \"\"\"美食信息\"\"\"\n    name: str = Field(description=\"美食名称\")\n    description: str = Field(description=\"美食描述和口味特点\")\n    where_to_eat: str = Field(description=\"推荐品尝地点\")",
+        "detail": "test-workspace.travel_agent",
+        "documentation": {}
+    },
+    {
+        "label": "Food",
+        "kind": 6,
+        "importPath": "test-workspace.travel_agent",
+        "description": "test-workspace.travel_agent",
+        "peekOfCode": "class Food(BaseModel):\n    \"\"\"美食信息\"\"\"\n    name: str = Field(description=\"美食名称\")\n    description: str = Field(description=\"美食描述和口味特点\")\n    where_to_eat: str = Field(description=\"推荐品尝地点\")\nclass TravelGuide(BaseModel):\n    \"\"\"旅游攻略信息\"\"\"\n    best_season: str = Field(description=\"最佳旅游季节\")\n    recommended_days: str = Field(description=\"建议游玩天数\")\n    transportation: str = Field(description=\"交通方式和建议\")",
+        "detail": "test-workspace.travel_agent",
+        "documentation": {}
+    },
+    {
+        "label": "TravelGuide",
+        "kind": 6,
+        "importPath": "test-workspace.travel_agent",
+        "description": "test-workspace.travel_agent",
+        "peekOfCode": "class TravelGuide(BaseModel):\n    \"\"\"旅游攻略信息\"\"\"\n    best_season: str = Field(description=\"最佳旅游季节\")\n    recommended_days: str = Field(description=\"建议游玩天数\")\n    transportation: str = Field(description=\"交通方式和建议\")\n    tips: str = Field(description=\"实用建议和注意事项\")\nclass TravelRecommendation(BaseModel):\n    \"\"\"旅游推荐的结构化输出\"\"\"\n    city: str = Field(description=\"城市名称\")\n    attractions: list[Attraction] = Field(description=\"推荐景点列表\")",
+        "detail": "test-workspace.travel_agent",
+        "documentation": {}
+    },
+    {
+        "label": "TravelRecommendation",
+        "kind": 6,
+        "importPath": "test-workspace.travel_agent",
+        "description": "test-workspace.travel_agent",
+        "peekOfCode": "class TravelRecommendation(BaseModel):\n    \"\"\"旅游推荐的结构化输出\"\"\"\n    city: str = Field(description=\"城市名称\")\n    attractions: list[Attraction] = Field(description=\"推荐景点列表\")\n    foods: list[Food] = Field(description=\"推荐美食列表\")\n    travel_guide: TravelGuide = Field(description=\"旅游攻略\")\n# 初始化 DeepSeek LLM\nllm = init_chat_model(model=\"deepseek-chat\",api_key=os.getenv(\"DEEPSEEK_API_KEY\"),base_url=\"https://api.deepseek.com\")\n# 使用 with_structured_output 设置结构化输出\nstructured_llm = llm.with_structured_output(TravelRecommendation)",
+        "detail": "test-workspace.travel_agent",
+        "documentation": {}
+    },
+    {
+        "label": "get_travel_recommendation_stream",
+        "kind": 2,
+        "importPath": "test-workspace.travel_agent",
+        "description": "test-workspace.travel_agent",
+        "peekOfCode": "def get_travel_recommendation_stream(city: str) -> Iterator[TravelRecommendation]:\n    \"\"\"流式获取指定城市的旅游推荐\n    Args:\n        city: 城市名称\n    Yields:\n        Iterator[TravelRecommendation]: 流式输出的旅游推荐信息\n    \"\"\"\n    try:\n        for chunk in travel_chain.stream({\"city\": city}):\n            yield chunk",
+        "detail": "test-workspace.travel_agent",
+        "documentation": {}
+    },
+    {
+        "label": "format_travel_output",
+        "kind": 2,
+        "importPath": "test-workspace.travel_agent",
+        "description": "test-workspace.travel_agent",
+        "peekOfCode": "def format_travel_output(recommendation: TravelRecommendation) -> str:\n    \"\"\"格式化输出旅游推荐信息\n    Args:\n        recommendation: TravelRecommendation 对象\n    Returns:\n        str: 格式化后的输出字符串\n    \"\"\"\n    if not recommendation:\n        return \"无法获取旅游推荐信息\"\n    output = f\"\\n{'='*60}\\n\"",
+        "detail": "test-workspace.travel_agent",
+        "documentation": {}
+    },
+    {
+        "label": "stream_travel_recommendation",
+        "kind": 2,
+        "importPath": "test-workspace.travel_agent",
+        "description": "test-workspace.travel_agent",
+        "peekOfCode": "def stream_travel_recommendation(city: str):\n    \"\"\"流式输出旅游推荐信息，实时显示\n    Args:\n        city: 城市名称\n    \"\"\"\n    print(f\"\\n🏙️  {city} 旅游推荐\")\n    print(\"=\"*60)\n    # 用于存储流式数据\n    city_name = city\n    attractions = []",
+        "detail": "test-workspace.travel_agent",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "test-workspace.travel_agent",
+        "description": "test-workspace.travel_agent",
+        "peekOfCode": "def main():\n    \"\"\"主函数，交互式查询旅游信息\"\"\"\n    print(\"🌍 旅游智能助手 - 基于 LangChain + DeepSeek (流式输出)\")\n    print(\"=\"*60)\n    while True:\n        city = input(\"\\n请输入您想了解的城市名称（输入 'quit' 退出）: \").strip()\n        if city.lower() in ['quit', 'q', '退出']:\n            print(\"\\n感谢使用旅游智能助手，祝您旅途愉快！🎉\")\n            break\n        if not city:",
+        "detail": "test-workspace.travel_agent",
+        "documentation": {}
+    },
+    {
+        "label": "llm",
+        "kind": 5,
+        "importPath": "test-workspace.travel_agent",
+        "description": "test-workspace.travel_agent",
+        "peekOfCode": "llm = init_chat_model(model=\"deepseek-chat\",api_key=os.getenv(\"DEEPSEEK_API_KEY\"),base_url=\"https://api.deepseek.com\")\n# 使用 with_structured_output 设置结构化输出\nstructured_llm = llm.with_structured_output(TravelRecommendation)\n# 创建旅游推荐提示模板\ntravel_prompt = ChatPromptTemplate.from_template(\"\"\"\n你是一位专业的旅游顾问，请为用户推荐{city}的旅游信息。\n请提供以下信息：\n1. 推荐至少3-5个该城市最具代表性的景点，包括景点描述和建议游览时长\n2. 推荐至少3-5种当地特色美食，包括美食描述和推荐品尝地点\n3. 提供详细的旅游攻略，包括最佳旅游季节、建议游玩天数、交通方式和实用建议",
+        "detail": "test-workspace.travel_agent",
+        "documentation": {}
+    },
+    {
+        "label": "structured_llm",
+        "kind": 5,
+        "importPath": "test-workspace.travel_agent",
+        "description": "test-workspace.travel_agent",
+        "peekOfCode": "structured_llm = llm.with_structured_output(TravelRecommendation)\n# 创建旅游推荐提示模板\ntravel_prompt = ChatPromptTemplate.from_template(\"\"\"\n你是一位专业的旅游顾问，请为用户推荐{city}的旅游信息。\n请提供以下信息：\n1. 推荐至少3-5个该城市最具代表性的景点，包括景点描述和建议游览时长\n2. 推荐至少3-5种当地特色美食，包括美食描述和推荐品尝地点\n3. 提供详细的旅游攻略，包括最佳旅游季节、建议游玩天数、交通方式和实用建议\n请确保信息准确、详细且实用。\n\"\"\")",
+        "detail": "test-workspace.travel_agent",
+        "documentation": {}
+    },
+    {
+        "label": "travel_prompt",
+        "kind": 5,
+        "importPath": "test-workspace.travel_agent",
+        "description": "test-workspace.travel_agent",
+        "peekOfCode": "travel_prompt = ChatPromptTemplate.from_template(\"\"\"\n你是一位专业的旅游顾问，请为用户推荐{city}的旅游信息。\n请提供以下信息：\n1. 推荐至少3-5个该城市最具代表性的景点，包括景点描述和建议游览时长\n2. 推荐至少3-5种当地特色美食，包括美食描述和推荐品尝地点\n3. 提供详细的旅游攻略，包括最佳旅游季节、建议游玩天数、交通方式和实用建议\n请确保信息准确、详细且实用。\n\"\"\")\n# 创建旅游推荐链\ntravel_chain = travel_prompt | structured_llm",
+        "detail": "test-workspace.travel_agent",
+        "documentation": {}
+    },
+    {
+        "label": "travel_chain",
+        "kind": 5,
+        "importPath": "test-workspace.travel_agent",
+        "description": "test-workspace.travel_agent",
+        "peekOfCode": "travel_chain = travel_prompt | structured_llm\ndef get_travel_recommendation_stream(city: str) -> Iterator[TravelRecommendation]:\n    \"\"\"流式获取指定城市的旅游推荐\n    Args:\n        city: 城市名称\n    Yields:\n        Iterator[TravelRecommendation]: 流式输出的旅游推荐信息\n    \"\"\"\n    try:\n        for chunk in travel_chain.stream({\"city\": city}):",
+        "detail": "test-workspace.travel_agent",
+        "documentation": {}
+    }
+]
